@@ -1,4 +1,4 @@
-# PROBLEM DEFINITION
+
 ## Designers: Prateek Chandra, Praveen Savadkar, Pooja M. Malagund, Pawan Kumar Singh
 ### Questions asked to the clients for arriving at the objectives, constraints and functions
 
