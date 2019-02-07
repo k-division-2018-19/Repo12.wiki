@@ -5,7 +5,7 @@
 3. Pooja M Malagund
 4. Pawan Kumar Singh
 
-                                Table 1. Identifying Objectives, Constraints and Functions
+                       Table 1. Identifying Objectives, Constraints and Functions
 
 **SL NO.**| **QUESTIONS SUCH AS** |**THIS QUESTION HELPS THE DESIGNER TO**
 -|-|-
@@ -19,7 +19,7 @@
 8|Would you wish to support more than two players on the game machine?|Identify function
 9|Would you prefer a low maintenance machine?|Identify function
 
-                                         Table 2. Identifying Requirements
+                                Table 2. Identifying Requirements
 
 Observation and from Lit.Survey|Requirements
 -|-
@@ -27,3 +27,21 @@ Based on the client's need the game should run longer.|The game should run for m
 Based on the client's budget the machine should cost lesser. | The maximum cost is Rs.4000.
 Based on users demand the game machine should involve multiplayers.|Minimum two players.
 Based on client's remark|Machine should be low maintenance.
+
+### 1.1 Identify client's objectives
+
+Step 1:Prepare a list of design objectives
+
+SL NO.|OBJECTIVES
+-|-
+1|The machine should offer an entertaining game.
+2|The game machine should be highly efficient.
+3|The game machine should be a portable one and shouldn't remain fixed to ground.
+4|The machine should run on electricity.
+
+### 1.2 Prioritize the identified design objectives
+
+OBJECTIVES|Machine should offer an entertaining game|Game machine should be highly efficient|Game machine should be portable|TOTAL
+Machine should offer an entertaining game|****|1|1|2
+Game machine should be highly efficient|0|****|1|1
+Game machine should be portable|0|0|****|0
