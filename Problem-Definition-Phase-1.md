@@ -28,7 +28,7 @@ Based on the client's budget the machine should cost lesser. | The maximum cost 
 Based on users demand the game machine should involve multiplayers.|Minimum two players.
 Based on client's remark|Machine should be low maintenance.
 
-### 1.1 Identify client's objectives
+## 1.1 Identify client's objectives
 
 Step 1:Prepare a list of design objectives
 
@@ -39,9 +39,46 @@ SL NO.|OBJECTIVES
 3|The game machine should be a portable one and shouldn't remain fixed to ground.
 4|The machine should run on electricity.
 
-### 1.2 Prioritize the identified design objectives
+## 1.2 Prioritize the identified design objectives
+
+Priority among various objects is set through a technique called Pair-wise Comparison Chart(PCC)
 
 OBJECTIVES|Machine should offer an entertaining game|Game machine should be highly efficient|Game machine should be portable|TOTAL
-Machine should offer an entertaining game|****|1|1|2
-Game machine should be highly efficient|0|****|1|1
-Game machine should be portable|0|0|****|0
+-|-|-|-|-
+Machine should offer an entertaining game|-|1|1|2
+Game machine should be highly efficient|0|-|1|1
+Game machine should be portable|0|0|-|0
+
+Rank the objectives in order of decreasing value of importance and the list is:
+
+ 1.Machine should offer an entertaining game.
+ 2.Game machine should be highly efficient.
+ 3.Game machine should be portable.
+
+### Problem definition version 1.1
+
+**Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:**
+To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity.
+
+## 1.2 Identify constraints
+
+SL NO.|CONSTRAINTS
+-|-
+1.| The maximum cost invested for the game machine should be 4000 rupees.
+2.|The game should run for at least 5 minutes.
+3.| The game machine should involve a minimum number of two players. 
+
+### Problem definition version 1.2
+
+To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a minimum number of two players. 
+
+## 1.3 Establish Functions
+
+SL NO.|FUNCTIONS
+-|-
+1.|To construct the game machine so as to offer game for more than two players.
+2.|The game machine requires low maintenance.
+
+### Problem definition version 1.3
+
+To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a minimum number of two players. The game machine is constructed so as to offer game for more than teo players and the game machine requires low maintenance effort. 
