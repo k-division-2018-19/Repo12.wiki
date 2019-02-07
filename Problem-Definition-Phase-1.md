@@ -18,3 +18,12 @@
 7|What should be the minimum number of players?|Identify constraint
 8|Would you wish to support more than two players on the game machine?|Identify function
 9|Would you prefer a low maintenance machine?|Identify function
+
+                                         Table 2. Identifying Requirements
+
+Observation and from Lit.Survey|Requirements
+-|-
+Based on the client's need the game should run longer.|The game should run for minimum 5 minutes.
+Based on the client's budget the machine should cost lesser. | The maximum cost is Rs.4000.
+Based on users demand the game machine should involve multiplayers.|Minimum two players.
+Based on client's remark|Machine should be low maintenance.
