@@ -18,6 +18,7 @@
 7|What should be the minimum number of players?|Identify constraint
 8|Would you wish to support more than two players on the game machine?|Identify function
 9|Would you prefer a low maintenance machine?|Identify function
+10|Do you want the game to offer multiple chances in one round?|Identify function
 
                                 Table 2. Identifying Requirements
 
