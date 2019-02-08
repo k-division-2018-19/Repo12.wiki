@@ -72,7 +72,7 @@ SL NO.|CONSTRAINTS
 
 ### Problem definition version 1.2
 
-To design a portable game machine. The game machine should be safe for the user and it should offer challenging game. The machine should be highly power efficient. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should include option of multiplayers. 
+To design a portable game machine. The game machine should be safe for the user and it should offer challenging game. The machine should be highly power efficient. The maximum cost invested for the game machine should be 4000 rupees. The game should run for multiple rounds. The game machine should include option of multiplayers. 
 
 ## 1.3 Establish Functions
 
