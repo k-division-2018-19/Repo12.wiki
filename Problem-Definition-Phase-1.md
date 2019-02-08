@@ -25,7 +25,7 @@ Observation and from Lit.Survey|Requirements
 -|-
 Based on the client's need the game should run longer.|The game should run for minimum 5 minutes.
 Based on the client's budget the machine should cost lesser. | The maximum cost is Rs.4000.
-Based on users demand the game machine should involve multiplayers.|Minimum two players.
+Based on users demand the game machine should involve multiplayers.|Two players.
 Based on client's remark|Machine should be low maintenance.
 
 ## 1.1 Identify client's objectives
@@ -66,19 +66,19 @@ SL NO.|CONSTRAINTS
 -|-
 1.| The maximum cost invested for the game machine should be 4000 rupees.
 2.|The game should run for at least 5 minutes.
-3.| The game machine should involve a minimum number of two players. 
+3.| The game machine should involve multiplayers. 
 
 ### Problem definition version 1.2
 
-To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a minimum number of two players. 
+To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a multiplayers. 
 
 ## 1.3 Establish Functions
 
 SL NO.|FUNCTIONS
 -|-
-1.|To construct the game machine so as to offer game for more than two players.
+1.|To construct the game machine so as to offer game for two players.
 2.|The game machine requires low maintenance.
 
 ### Problem definition version 1.3
 
-To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a minimum number of two players. The game machine is constructed so as to offer game for more than teo players and the game machine requires low maintenance effort. 
+To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a multiplayers. The game machine is constructed so as to offer game for two players and the game machine requires low maintenance effort. 
