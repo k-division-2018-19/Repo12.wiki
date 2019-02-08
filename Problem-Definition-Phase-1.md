@@ -43,22 +43,24 @@ SL NO.|OBJECTIVES
 
 Priority among various objects is set through a technique called Pair-wise Comparison Chart(PCC)
 
-OBJECTIVES|Machine should offer an entertaining game|Game machine should be highly efficient|Game machine should be portable|TOTAL
--|-|-|-|-
-Machine should offer an entertaining game|****|1|1|2
-Game machine should be highly efficient|0|****|1|1
-Game machine should be portable|0|0|****|0
+OBJECTIVE|Safety of user|Machine should offer an entertaining game|Game machine should be highly efficient|Game machine should be portable|TOTAL
+-|-|-|-|-|-
+Safety of user|-|1|1|1|3
+Machine should offer an entertaining game|0|-|1|1|2
+Game machine should be highly efficient|0|0|-|1|1
+Game machine should be portable|0|0|0|-|0
 
 Rank the objectives in order of decreasing value of importance and the list is:
 
- 1.Machine should offer an entertaining game.
- 2.Game machine should be highly efficient.
- 3.Game machine should be portable.
+ 1.The machine should be safe to use.
+ 2.Machine should offer an entertaining game.
+ 3.Game machine should be highly efficient.
+ 4.Game machine should be portable.
 
 ### Problem definition version 1.1
 
 **Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:**
-To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity.
+To design a safe and portable game machine. The game machine should offer challenging game and should be  highly power  efficient.
 
 ## 1.2 Identify constraints
 
@@ -70,7 +72,7 @@ SL NO.|CONSTRAINTS
 
 ### Problem definition version 1.2
 
-To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a multiplayers. 
+To design a portable game machine. The game machine should be safe for the user and it should offer challenging game. The machine should be highly power efficient. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a multiplayers. 
 
 ## 1.3 Establish Functions
 
@@ -81,4 +83,4 @@ SL NO.|FUNCTIONS
 
 ### Problem definition version 1.3
 
-To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a multiplayers. The game machine is constructed so as to offer game for two players and the game machine requires low maintenance effort. 
+To design a portable game machine. The game machine should be safe for the user and it should offer challenging game. The machine should be highly power efficient.The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a multiplayers. The game machine is constructed so as to offer game for two players and the game machine requires low maintenance effort. 
