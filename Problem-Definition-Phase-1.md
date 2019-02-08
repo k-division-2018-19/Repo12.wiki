@@ -12,7 +12,7 @@
 1|What is the main purpose of machine?|Establish client's objectives
 2|What should be the efficiency of the machine?|Establish client's objectives
 3|Do you need a portable machine?|Establish client's objectives
-4|How should the machine run (on electricity/battery power)?|Establish client's objectives
+4|Do you want to specify any genre of gaming?|Establish client's objectives
 5|What is the budget for this machine?|Identify constraint
 6|How long should one game run?|Identify constraint
 7|What should be the minimum number of players?|Identify constraint
@@ -34,7 +34,7 @@ Step 1:Prepare a list of design objectives
 
 SL NO.|OBJECTIVES
 -|-
-1|The machine should offer an entertaining game.
+1|The machine should offer challenging game.
 2|The game machine should be highly efficient.
 3|The game machine should be a portable one and shouldn't remain fixed to ground.
 4|The machine should run on electricity.
@@ -53,7 +53,7 @@ Game machine should be portable|0|0|0|-|0
 Rank the objectives in order of decreasing value of importance and the list is:
 
  1.The machine should be safe to use.
- 2.Machine should offer an entertaining game.
+ 2.Machine should offer challenging gameplay.
  3.Game machine should be highly efficient.
  4.Game machine should be portable.
 
@@ -68,18 +68,19 @@ SL NO.|CONSTRAINTS
 -|-
 1.| The maximum cost invested for the game machine should be 4000 rupees.
 2.|The game should run for at least 5 minutes.
-3.| The game machine should involve multiplayers. 
+3.| The game machine should include option of multiplayers. 
 
 ### Problem definition version 1.2
 
-To design a portable game machine. The game machine should be safe for the user and it should offer challenging game. The machine should be highly power efficient. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a multiplayers. 
+To design a portable game machine. The game machine should be safe for the user and it should offer challenging game. The machine should be highly power efficient. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should include option of multiplayers. 
 
 ## 1.3 Establish Functions
 
 SL NO.|FUNCTIONS
 -|-
-1.|To construct the game machine so as to offer game for two players.
+1.|To construct the game machine so as to offer game for multiple players.
 2.|The game machine requires low maintenance.
+3.|The game should offer multiple chances to the players.
 
 ### Problem definition version 1.3
 
