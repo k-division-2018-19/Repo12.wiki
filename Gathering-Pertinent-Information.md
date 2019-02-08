@@ -66,3 +66,182 @@ Genre: Young adult non-fiction
 
 
 [b)](https://target.scene7.com/is/image/Target/GUEST_50dc4765-6277-462d-9300-394a1208dfd8?wid=488&hei=488&fmt=pjpeg)
+
+C) Replay: The History of Video Games
+Multiple journalists praised the book's treatment of European game history, which had been neglected in previous works,and criticized its organizational structure.At the time of its release, Chris Baker of Wired wrote that Replay was the most thorough and comprehensive history of the subject. Colin Moriarty of IGN noted the book's generalist position in relation to other game histories, as of 2014. He added that Donovan's thoroughness made for an interesting story about the industry's humble origins. Moriarty appreciated Donovan's approach to the European computer-centric and pre-console history as a departure from the litany of publications on early American companies and Japan's entry into the American market.
+
+
+Originally published: 20 April 2010
+
+
+Author: Tristan Donovan   
+ 
+![](https://images-na.ssl-images-amazon.com/images/I/51cAo4ybWYL._SX331_BO1,204,203,200_.jpg)
+ 
+**3.2] Existing Solutions**
+
+1]Space Invaders:-	1978	Considered the game that revolutionized the video game industry. The first blockbuster video game, it established the shoot 'em up genre,and has influenced most shooter games since.
+
+
+2]Galaxian:-	1979	Created to compete with Space Invaders. One of the earliest games using multi-color sprites. Aliens move in a swooping formation and attack by dive bombing the player's ship.
+
+
+3]Lunar Lander:-	1979	Arcade version of an earlier minicomputer game concept. First Atari coin-op to use vector graphics.
+
+
+4]Asteroids:-	1979	Atari's most successful coin-operated game. It is one of the first to allow players to enter their initials for a high score.
+
+
+5]Battlezone:-	1980	Custom cabinet with novel dual-joystick controls, using two 2-way joysticks for movement, and periscope-like viewer. Early use of first-person pseudo 3-D vector graphics. It is widely considered the first virtual reality arcade game. Also used as the basis for a military simulator.
+
+
+6]Berzerk:-	1980	Stern Electronics	Early use of speech synthesis was also translated into other languages in Europe. Indestructible adversary appears in order to eliminate lingering players. This became an oft-employed device (e.g. Hallmonsters in Venture) to increase challenge and limit play duration of arcade games.
+
+
+7]Centipede:-	1980	Co-created by programmer Dona Bailey.
+
+
+8]Missile Command:-	1980	Theme of the game was influenced by the Cold War era.
+
+
+9]Pac-Man:-	1980		One of the most popular and influential games, it had the first gaming mascot, established maze chase genre, opened gaming to female audiences, and introduced power-ups and cutscenes. 
+ 
+
+**3.3 DIY**
+
+**Instructables.com**
+
+1. Pick a cabinet:- 
+![](https://cdn.instructables.com/FHS/7KXA/H742YSKR/FHS7KXAH742YSKR.LARGE.jpg?auto=webp&width=525)
+
+The first obvious choice is to build one from scratch. This offers the biggest set of positive and negative factors. For one you can make it custom to whatever size or shape that you want. 
+
+2. Strip down:-
+![](https://cdn.instructables.com/F2L/PRCS/H742YSKY/F2LPRCSH742YSKY.LARGE.jpg?auto=webp&width=933)
+
+ Start by stripping down everything After you get everything pulled apart start rebuilding.
+
+3. Decide on Monitor Mounting:-
+![](https://cdn.instructables.com/FC3/4FR4/H742YSL4/FC34FR4H742YSL4.LARGE.jpg?auto=webp&width=525)
+
+ Many purists will only use arcade monitors - they are heavy, bulky and expensive; but they give you an authentic crappy look that will magically transport you right back to the eighties. 
+We can opt for a monitor and not a TV because we can power on and off with the computer.
+
+4. Build a Control Deck:-
+![](https://cdn.instructables.com/F69/YDB0/H742YSL8/F69YDB0H742YSL8.LARGE.jpg?auto=webp&width=933)
+
+  Design the original clamp system so that we can build multiple decks with different control schemes and switch them out.
+
+5. Controls
+![](https://cdn.instructables.com/FLX/EVAM/H742YSLB/FLXEVAMH742YSLB.LARGE.jpg?auto=webp&width=800)
+
+
+6. Monitor, Bezel, Acrylic/Glass:-
+![](https://cdn.instructables.com/F92/FXI6/H742YSKD/F92FXI6H742YSKD.LARGE.jpg?auto=webp&width=933)
+
+ Many purists will tell the only way to make a REAL arcade is to by a real arcade monitor. It's the only way to get games to have authentic looking scan lines.
+
+7. Internals:- 
+
+![](https://cdn.instructables.com/FB1/XYIS/H742YSKJ/FB1XYISH742YSKJ.LARGE.jpg)
+Power strip:remote controls, battery backups, and other cool features.
+
+PC / Console:Install either a game system or PC into your cabinet or build one yourself or find someone to build it custom for you.
+
+**Youtube**
+1. [DIY Gumball Game Machine](https://youtu.be/wlBDWM9Ci3A) 
+ In this video show you how to make gumball game machine from cardboard.
+
+2. [Claw Machine](https://youtu.be/eAzB_x1HEsU)
+
+**3.4]Components and Subcomponents**
+
+Parts of game machine
+
+Types of cabinets	
+There are many types of arcade cabinets, some in fact being custom-made for a particular game; however, the most common are the upright, the cocktail or table, and the sit-down.
+
+1]Upright cabinets	
+
+Upright cabinets
+Upright cabinets are by far the most common in North America. They are usually made of wood and metal, about six feet or two meters tall, with the control panel set perpendicular to the monitor at slightly above waist level. The monitor is housed inside the cabinet, at approximately eye level. The marquee is above it, and often overhangs it.
+
+Controls are most commonly a joystick for as many players as the game allows, plus action buttons and "player" buttons which serve the same purpose as the start button on console gamepads. Trackballs are sometimes used instead of joysticks, especially in games from the early 1980s. Spinners (knobs for turning, also called "paddle controls") are used to control game elements that move strictly horizontally or vertically, such as the paddles in Arkanoid and Pong. Games such as Robotron: 2084, Smash TV and Battlezone use double joysticks instead of action buttons. Some versions of the original Street Fighter had pressure-sensitive rubber pads instead of buttons.
+
+If an upright is housing a driving game, it may have a steering wheel and throttle pedal instead of a joystick and buttons. If the upright is housing a shooting game, it may have light guns attached to the front of the machine, via durable cables. Some arcade machines had the monitor placed at the bottom of the cabinet with a mirror mounted at around 45 degrees above the screen facing the player. This was done to save space, a large CRT monitor would otherwise poke out the back of the cabinet, and possibly to avoid eye strain from looking directly up-close at the monitor. To correct for the mirrored image, some games had an option to flip the video output using a dip switch setting. Other genres of game such as Guitar Freaks feature controllers resembling musical instruments.
+
+Upright cabinet shape designs varies from the simplest symmetric perpendicular boxes as with Star Trek to complicated asymmetric forms.
+
+Games are typically for one or two players; however, games such as Gauntlet feature as many as four sets of controls.
+
+2]Cocktail or table cabinets
+
+A cocktail cabinet. This style is sometimes referred to as Japanese or Aussie style.
+Cocktail cabinets are shaped like low, rectangular tables, with the controls usually set at either of the broad ends, or, though not as common, at the narrow ends, and the monitor inside the table, the screen facing upward. Two-player games housed in cocktails were usually alternant, each player taking turns. The monitor reverses its orientation (game software controlled) for each player, so that everything seems right-side-up from each perspective. This requires special programming of the cocktail versions of the game (usually set by dip switches). The monitor's orientation is usually in player two's favour only in two-player games when it's player two's turn, and in player one's favour all other times. Simultaneous, 4 player games that are built as a cocktail include Warlords, and others.
+
+Cocktail cabinet versions were usually released alongside the upright version of the same game. They were relatively common in the 1980s, especially during the Golden Age of Arcade Games, but have since lost popularity. Their main advantage over upright cabinets was their smaller size, making them seem less obtrusive, although requiring more floor space (more so by having players seated at each end). The top of the table was covered with a piece of tempered glass, making it convenient to set drinks on (hence the name), and they were often seen in bars and pubs.
+
+3]Candy cabinets	
+
+A candy cabinet
+Owing to the resemblance of the plastic to hard candy, they are often known as "candy cabinets", by both arcade enthusiasts and by people in the industry. They are also generally easier to clean and move than upright cabinets, but usually just as heavy as most have 29" screens, as opposed to 20"-25". They are positioned so that the player can sit down on a chair or stool and play for extended periods. SNK sold many Neo-Geo MVS cabinets in this configuration, though most arcade games made in Japan that only use a joystick and buttons will come in a sit-down cabinet variety. In Japanese arcades, this type of cabinet is generally more prevalent than the upright kind, and they are usually lined up in uniform-looking rows. A variant of this, often referred to as "versus-style" cabinets are designed to look like two cabinets facing each other, with two monitors and separate controls allowing two players to fight each other without having to share the same monitor and control area. Some newer cabinets can emulate these "versus-style" cabinets through networking.
+
+4]Deluxe cabinets	
+
+Most commonly used for games involving gambling, long stints of gaming, or vehicles, such as fighting games, flight simulators, and racing games. These cabinets typically have equipment resembling the controls of a vehicle (though some of them are merely large cabinets with fair features such as a great screen or chairs). Driving games may have a bucket seat, foot pedals, a stick shift, and even an ignition, while flight simulators may have a flight yoke or joystick, and motorcycle games handle bars and a seat shaped like a full-size bike. Often, these cabinets are arranged side-by-side, to allow players to compete together. Some of these cabinets are very elaborate, and include hydraulics which move the player according to the action on screen. Sega is among the biggest manufacturers of these kinds of cabinets, while Namco released Ridge Racer Full Scale, in which the player sat in a full size Mazda MX-5 road car.
+
+Cockpit and environmental cabinets	
+
+These are close relatives to deluxe cabinets except the player sits inside the game itself. Examples of this can be seen on the Killer List of Videogames for games such as Star Wars, Sinistar or Discs of Tron.
+
+5]Mini cabinets	Edit
+The mini or cabaret is a squatter version of the upright cabinet. It may also have a smaller monitor. Mini cabinets spare bulk and are easier for small children to play than some full-size cabinets.
+
+6]Countertop cabinets
+
+Countertop or bartop cabinets are usually only large enough to house their monitors and control panels. They are often used for trivia and gambling-type games, and are usually found installed on bars or tables in pubs and restaurants. These cabinets often have touchscreen controls instead of traditional push-button controls. They are also fairly popular with home use, as they can be placed upon a table or countertop.
+
+7]Large-scale satellite machines	
+
+Usually found in Japan, these machines have multiple screens interconnected to one system, sometimes with one big screen in the middle. These also often feature the dispension of different type of cards, either a smartcard in order to save stats and progress, or trading cards used in the game.
+
+8]Restoration	
+
+Since arcade games are becoming increasingly popular as collectibles, an entire niche industry has sprung up focused on arcade cabinet restoration. There are many websites (both commercial and hobbyist) and newsgroups devoted to arcade cabinet restoration. They are full of tips and advice on restoring games to mint condition.
+
+9]Artwork	
+
+Often game cabinets were used to host a variety of games. Often after the cabinet's initial game was removed and replaced with another, the cabinet's side art was painted over (usually black) so that the cabinet wouldn't misrepresent the game contained within. The side art was also painted over to hide damaged or faded artwork.
+
+Of course, hobbyists prefer cabinets with original artwork in the best possible condition. Since machines with good quality art are hard to find, one of the first tasks is stripping any old artwork or paint from the cabinet. This is done with conventional chemical paint strippers or by sanding (preferences vary). Normally artwork cannot be preserved that has been painted over and is removed with any covering paint. New paint can be applied in any manner preferred (roller, brush, spray). Paint used is often just conventional paint with a finish matching the cabinet's original paint.
+
+Many games had artwork which was silkscreened directly on the cabinets. Others used large decals for the side art. Some manufacturers produce replication artwork for popular classic games—each varying in quality. This side art can be applied over the new paint after it has dried. These appliques can be very large and must be carefully applied to avoid bubbles or wrinkles from developing. Spraying the surface with a slightly soapy water solution allows the artwork to be quickly repositioned if wrinkles or bubbles develop like in window tinting applications.
+
+10]Control panels, bezels, marquees	
+
+Acquiring these pieces is harder than installing them. Many hobbyists trade these items via newsgroups or sites such as eBay (the same is true for side art). As with side art, some replication art shops also produce replication artwork for these pieces that is indistinguishable from original. Some even surpass the originals in quality. Once these pieces are acquired, they usually snap right into place.
+
+If the controls are worn and need replacing, if the game is popular, they can be easily obtained. Rarer game controls are harder to come by, but some shops stock replacement controls for classic arcade games. Some shops manufacture controls that are more robust than originals and fit a variety of machines. Installing them takes some experimentation for novices, but are usually not too difficult to place.
+
+11] Monitors	
+
+Raster monitors are easier to service than vector monitors. Normally, unless the main tube is blown, a raster monitor will provide good display characteristics with perhaps a few minor color adjustments. Vector monitors, on the other hand, can be challenging or very costly to service, and some can't be repaired at all (they have dwindled in use since the 1980s and parts are hard to come by). Sometimes they will have to be replaced completely, but even finding replacement monitors is difficult since few, if any, are produced any longer. Bare new CRTs are still available from some suppliers (vector monitors use the same basic tube as a raster, just with different electronics), but as they are bare tubes they usually require the yoke to be removed from the old tube and fitted to the new tube and setting up, which isn't usually a job that can be undertaken by the amateur arcade collector. Retrofitting other monitor technologies to emulate vector graphics can also be done.
+
+Some electronic components are stressed by the hot, cramped conditions inside a cabinet. Electrolytic capacitors dry out over time, and in many classic arcade cabinets their service life is nearing the end. If a game has its original raster monitor, it will usually need to be "re-capped"—that is, some capacitors will need to be replaced so the monitor will deliver a proper image. Due to the size of the capacitors and the voltages present inside a video monitor, this can be a dangerous activity and should only be attempted by experienced hobbyists or professionals. If a monitor is broken, a replacement can usually be obtained via coin-op distributors or parts suppliers.
+
+12] Wiring	
+
+If a cabinet needs rewiring, some wiring kits are available over the Internet. An experienced hobbyist can usually solve most wiring problems through trial and error.
+
+Many cabinets are converted to be used to host a game other than the original. In these cases, if both games conform to the JAMMA standard, the process is simple. Other conversions can be more difficult, but some manufacturers such as Nintendo have produced kits to ease the conversion process (Nintendo manufactured kits to convert a cabinet from Classic wiring to VS. wiring). 
+
+3.7]** 
+
+3.8]**Cost estimation*  
+
+
+Arcade games are very expensive, costing between $1000 and $4000 for a brand new unit - you're going to need at least a dozen games, so that's roughly a $30,000 investment right there just for machines. 
+
+
+
+
