@@ -23,7 +23,7 @@
 
 Observation and from Lit.Survey|Requirements
 -|-
-Based on the client's need the game should run longer.|The game should run for minimum 5 minutes.
+Based on the client's need the game should should be challenging enough.|The game should challenge the users so that they enjoy the experience.
 Based on the client's budget the machine should cost lesser. | The maximum cost is Rs.4000.
 Based on users demand the game machine should involve multiplayers.|Two players.
 Based on client's remark|Machine should be low maintenance.
@@ -45,9 +45,9 @@ Priority among various objects is set through a technique called Pair-wise Compa
 
 OBJECTIVES|Machine should offer an entertaining game|Game machine should be highly efficient|Game machine should be portable|TOTAL
 -|-|-|-|-
-Machine should offer an entertaining game|-|1|1|2
-Game machine should be highly efficient|0|-|1|1
-Game machine should be portable|0|0|-|0
+Machine should offer an entertaining game|****|1|1|2
+Game machine should be highly efficient|0|****|1|1
+Game machine should be portable|0|0|****|0
 
 Rank the objectives in order of decreasing value of importance and the list is:
 
