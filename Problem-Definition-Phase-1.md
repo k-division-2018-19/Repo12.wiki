@@ -52,10 +52,17 @@ Game machine should be portable|0|0|0|-|0
 
 Rank the objectives in order of decreasing value of importance and the list is:
 
- 1.The machine should be safe to use.
+ 1.The machine should be safe to use. 
+ 
+
  2.Machine should offer challenging gameplay.
+
+
  3.Game machine should be highly efficient.
+
+
  4.Game machine should be portable.
+
 
 ### Problem definition version 1.1
 
@@ -68,11 +75,11 @@ SL NO.|CONSTRAINTS
 -|-
 1.| The maximum cost invested for the game machine should be 4000 rupees.
 2.|The game should run for multiple rounds.
-3.| The game machine should include option of multiplayers. 
+3.| The game machine should include multiplayer options. 
 
 ### Problem definition version 1.2
 
-To design a portable game machine. The game machine should be safe for the user and it should offer challenging game. The machine should be highly power efficient. The maximum cost invested for the game machine should be 4000 rupees. The game should run for multiple rounds. The game machine should include option of multiplayers. 
+To design a portable game machine. The game machine should be safe for the user and it should offer challenging game. The machine should be highly power efficient. The maximum cost invested for the game machine should be 4000 rupees. The game should run for multiple rounds. The game machine should offer multiplayer option. 
 
 ## 1.3 Establish Functions
 
@@ -84,4 +91,4 @@ SL NO.|FUNCTIONS
 
 ### Problem definition version 1.3
 
-To design a portable game machine. The game machine should be safe for the user and it should offer challenging game. The machine should be highly power efficient.The maximum cost invested for the game machine should be 4000 rupees. The game should run for multiple rounds. The game machine should offer option of multiplayers and should offer multiple tries before the game ends. The game machine is constructed such that it requires low maintenance effort. 
+To design a portable game machine. The game machine should be safe for the user and it should offer challenging game. The machine should be highly power efficient.The maximum cost invested for the game machine should be 4000 rupees. The game should run for multiple rounds. The game machine should offer multiplayer option and should offer multiple tries before the game ends. The game machine is constructed such that it requires low maintenance effort. 
