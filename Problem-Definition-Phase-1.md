@@ -7,18 +7,23 @@
 
                        Table 1. Identifying Objectives, Constraints and Functions
 
-**SL NO.**| **QUESTIONS SUCH AS** |**THIS QUESTION HELPS THE DESIGNER TO**
--|-|-
-1|What is the main purpose of machine?|Establish client's objectives
-2|What should be the efficiency of the machine?|Establish client's objectives
-3|Do you need a portable machine?|Establish client's objectives
-4|Do you want to specify any genre of gaming?|Establish client's objectives
-5|What is the budget for this machine?|Identify constraint
-6|How long should one game run?|Identify constraint
-7|What should be the minimum number of players?|Identify constraint
-8|Would you wish to support more than two players on the game machine?|Identify function
-9|Would you prefer a low maintenance machine?|Identify function
-10|Do you want the game to offer multiple chances in one round?|Identify function
+**SL NO.**| **QUESTIONS SUCH AS** |**ANSWERS OF THE CLIENT**|**THIS QUESTION HELPS THE DESIGNER TO**
+-|-|-|-
+1|What is the main purpose of the machine?|To attract more people in a Mall's gaming zone.|Establish the client's objectives
+2|Do you need a portable machine?|Yes the machine should be light and compact enough to move it around the hall.|Establish client's objectives
+3|Do you want any specific genre of game?|No, the game can be of any genre.|Establish the client's objectives
+4|Do you intend to target any specific age group?|Children and teenagers.|Establish client's objectives
+5|The machine should be manual or automatic?|It should be automatic.|Establish client's objective
+6|What should be the approximate cost of the machine?|It should be around Rs. 4000|Identify constraint
+7|Do you want to suggest approximate dimensions of the machine|Maximum 100  * 100 * 100 cubic cm.|Identify constraint
+8|What should be the weight of the machine?|Around 3-4 kgs|Identify constraint
+9|Do you want multiplayer support?|Yes but not more than 2|Identify constraint
+10|Do you want the game to offer multiple rounds in a single game?|Yes|Identify function
+11|Do you want the game to be interactive?|Yes it should display messages|Identify function
+12|What should happen if the player wins?|He should get another chance to play the game for free but not more than 5 consequetive games|Identify function
+13|Do you want to add any more functions?|The machine should tell the user when the game is over by either displaying message or by means of some buzzer|Identify function
+
+
 
                                 Table 2. Identifying Requirements
 
