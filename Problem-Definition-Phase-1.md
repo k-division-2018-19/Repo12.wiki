@@ -29,10 +29,10 @@
 
 Observation and from Lit.Survey|Requirements
 -|-
-Based on the client's need the game should should be challenging enough.|The game should challenge the users so that they enjoy the experience.
-Based on the client's budget the machine should cost lesser. | The maximum cost is Rs.4000.
-Based on users demand the game machine should involve multiplayers.|Two players.
-Based on client's remark|Machine should be low maintenance.
+Based on the client's need the game should be challenging enough.|The game should challenge the users so that they enjoy the experience.
+The machine should be affordable to compete with the competition.|The cost of machine should not exceed Rs. 4000.
+The game should run long enough to satisfy the customer but not too long as the customers might get bored.|The game should run for 3-5 rounds.
+Based on client's remark the game machine should not occupy much space|Machine should be compact and portable.
 
 ## 1.1 Identify client's objectives
 
@@ -40,21 +40,22 @@ Step 1:Prepare a list of design objectives
 
 SL NO.|OBJECTIVES
 -|-
-1|The machine should offer challenging game.
-2|The game machine should be highly efficient.
-3|The game machine should be a portable one and shouldn't remain fixed to ground.
-4|The machine should run on electricity.
+1|The game machine should be safe for the user.
+2|The machine should offer challenging game.
+3|The cost of the machine should be competitive.
+4|The game machine should be a portable one and shouldn't remain fixed to ground.
+
 
 ## 1.2 Prioritize the identified design objectives
 
 Priority among various objects is set through a technique called Pair-wise Comparison Chart(PCC)
 
-OBJECTIVE|Safety of user|Machine should offer an entertaining game|Game machine should be highly efficient|Game machine should be portable|TOTAL
+OBJECTIVE|Safety of user|Machine should offer challenging gameplay|Game machine should be portable|Cost of machine should be competitive|TOTAL
 -|-|-|-|-|-
 Safety of user|-|1|1|1|3
-Machine should offer an entertaining game|0|-|1|1|2
-Game machine should be highly efficient|0|0|-|1|1
-Game machine should be portable|0|0|0|-|0
+Machine should offer challenging gameplay|0|-|1|1|2
+Game machine should be portable|0|0|-|1|1
+Cost of machine should be competitive|0|0|0|-|0
 
 Rank the objectives in order of decreasing value of importance and the list is:
 
@@ -64,37 +65,37 @@ Rank the objectives in order of decreasing value of importance and the list is:
  2.Machine should offer challenging gameplay.
 
 
- 3.Game machine should be highly efficient.
+ 3.Game machine should be portable.
 
 
- 4.Game machine should be portable.
+ 4.The cost of the machine should be competitive.
 
 
 ### Problem definition version 1.1
 
 **Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:**
-To design a safe and portable game machine. The game machine should offer challenging game and should be  highly power  efficient.
+To design a safe and portable game machine which offers challenging gameplay. It should be compact and portable and should have a competitive pricising.
 
 ## 1.2 Identify constraints
 
 SL NO.|CONSTRAINTS
 -|-
-1.| The maximum cost invested for the game machine should be 4000 rupees.
-2.|The game should run for multiple rounds.
-3.| The game machine should include multiplayer options. 
+1.| The maximum cost invested for the game machine should be around Rs. 4000 .
+2.|The dimensions of the machine must be less than 100 * 100 * 100 cm^3.
+3.| The game machine should weigh less than 4-5 kgs. 
 
 ### Problem definition version 1.2
 
-To design a portable game machine. The game machine should be safe for the user and it should offer challenging game. The machine should be highly power efficient. The maximum cost invested for the game machine should be 4000 rupees. The game should run for multiple rounds. The game machine should offer multiplayer option. 
+To design a safe and portable game machine which offers challenging gameplay. It should be compact and portable and should have a competitive pricising.It should not cost more than Rs. 4000 .The dimensions of the machine should be less than 100 * 100 * 100 cm^3 and it should weigh less than 4-5 kgs.
 
 ## 1.3 Establish Functions
 
 SL NO.|FUNCTIONS
 -|-
-1.|To construct the game machine so as to offer game for multiple players.
-2.|The game machine requires low maintenance.
-3.|The game should offer multiple chances to the players.
+1.|To construct the game machine which offers multiple rounds in a single game.
+2.|The game should be interactive.
+3.|If a player wins the game would be able to play the next game for free (at max 5 consecutive times).
 
 ### Problem definition version 1.3
 
-To design a portable game machine. The game machine should be safe for the user and it should offer challenging game. The machine should be highly power efficient.The maximum cost invested for the game machine should be 4000 rupees. The game should run for multiple rounds. The game machine should offer multiplayer option and should offer multiple tries before the game ends. The game machine is constructed such that it requires low maintenance effort. 
+To design a safe and portable game machine which offers challenging gameplay. It should be compact and portable and should have a competitive pricising.It should not cost more than Rs. 4000 .The dimensions of the machine should be less than 100 * 100 * 100 cm^3 and it should weigh less than 4-5 kgs.The machine should offer multiple rounds in a single game. The machine should be interactive. If a player wins a game, he would get to play the next game for free(at max 5 consecutive times). 
