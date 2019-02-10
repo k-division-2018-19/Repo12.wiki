@@ -7,12 +7,17 @@ A new shopping mall which has opened in Hubballi is interested to have an innova
 
 ## Introduction 
 
-GAMING MACHINE, also known as an arcade/coin-op machine, is the housing within which an arcade game's electronic hardware resides. Most cabinets designed since the mid-1980s conform to the Japanese Amusement Machine Manufacturers Association (JAMMA) wiring standard. Some include additional connectors for features not included in the standard.  
- 
-![](https://i.pinimg.com/originals/b4/2c/d9/b42cd9cc54d0ce93596ec74fd17cf2cd.jpg) 
+Gaming machine, also known as arcade/coin operated machine that offers a game. These gaming machines are often found in malls. There are variety of gaming machines with various genres.
+
+Few examples of gaming machine are claw crane (a type of arcade game), slot machine (casino gambling machine), arcade game (coin operated entertainment gaming machine), pinball (type of arcade game), etc.
+
+The gaming machine can offer different genre of games such as action, adventure, arcade, board, cards, casino, casual, educational, music, puzzle, racing, strategy, shooting, word, etc. The gaming machines at malls, restaurants and supermarkets are usually meant for children, teenagers and family.
+
+               ![](https://i.pinimg.com/originals/b4/2c/d9/b42cd9cc54d0ce93596ec74fd17cf2cd.jpg) 
  
 
-Information sources 
+##Information sources 
+
 1. **Wikipedia** 
  
 a)(https://en.wikipedia.org/wiki/Arcade_cabinet)  
