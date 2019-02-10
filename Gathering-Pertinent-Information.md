@@ -17,34 +17,25 @@ The gaming machine can offer different genre of games such as action, adventure,
 
 ### Wikipedia
 
-**[Claw Crane](https://en.wikipedia.org/wiki/Claw_crane)** 
-
-A claw crane is a type of arcade game known as merchandiser, commonly found in video arcades, supermarkets, restaurants, movie theatres and shopping malls.
+**[Claw Crane](https://en.wikipedia.org/wiki/Claw_crane)**  A claw crane is a type of arcade game known as merchandiser, commonly found in video arcades, supermarkets, restaurants, movie theatres and shopping malls.
 
 A claw vending machine consists of prizes. More expensive prizes are sometimes placed in a plastic bag so the toy is harder to pick up. The player inserts money or tokens into the machine, which then allows the player to manipulate a joystick that controls the claw for a variable amount of time. The player is able to move the claw back, forth, and sideways. Some machines allow the user to move the claw after it has partially descended. At the end of the play time, the claw descends and makes an attempt to grip. After the attempt, the claw then moves over an opening in the corner of the case and releases its contents.
 
-**[Arcade Game](https://en.wikipedia.org/wiki/Arcade_game)**
-
-An arcade game or coin-op is a coin-operated entertainment machine typically installed in public businesses such as restaurants, bars and amusement arcades. Most arcade games are video games, pinball machines, electro-mechanical games, redemption games or merchandisers. Arcade games often have short levels, simple and intuitive control schemes, and rapidly increasing difficulty. This is due to the environment of the Arcade, where the player is essentially renting the game for as long as their in-game avatar can stay alive.
+**[Arcade Game](https://en.wikipedia.org/wiki/Arcade_game)** An arcade game or coin-op is a coin-operated entertainment machine typically installed in public businesses such as restaurants, bars and amusement arcades. Most arcade games are video games, pinball machines, electro-mechanical games, redemption games or merchandisers. Arcade games often have short levels, simple and intuitive control schemes, and rapidly increasing difficulty. This is due to the environment of the Arcade, where the player is essentially renting the game for as long as their in-game avatar can stay alive.
 
 Virtually all modern arcade games (other than the very traditional Midway-type games at county fairs) make extensive use of solid state electronics, integrated circuits and Cathode Ray Tube screens. Arcade racing games have a simplified physics engine and do not require much learning time when compared with racing simulators. Cars can turn sharply without braking or understeer, and the AI rivals are sometimes programmed so they are always near the player (rubber band effect). 
 
-**[Pinball](https://en.wikipedia.org/wiki/Pinball)**
-
-Pinball is a type of arcade game, in which points are earned by a player manipulating one or more steel balls on a play field inside a glass covered cabinet called a pinball table. The primary objective of the game is to score as many points as possible.
+**[Pinball](https://en.wikipedia.org/wiki/Pinball)** Pinball is a type of arcade game, in which points are earned by a player manipulating one or more steel balls on a play field inside a glass covered cabinet called a pinball table. The primary objective of the game is to score as many points as possible. Many modern pinball machines include a story line where the player must complete certain objectives in a certain fashion to complete the story, usually earning high scores for different methods of completing the game. Points are earned when the ball strikes different targets on the play field. A drain is situated at the bottom of the play field, partially protected by player-controlled plastic bats called flippers. A game ends after all the balls fall into the drain a certain number of times. Secondary objectives are to maximize the time spent playing (by earning "extra balls" and keeping the ball in play as long as possible) and to earn bonus games (known as "replays"). 
 
 ### YouTube
 
-[Arcade Cabinet Build](https://www.youtube.com/watch?v=K3QXLQ1UXqs&start_radio=1&list=RDQMtuttpJc13lE) This is the video of making a game machine obtained from a YouTube channel “I like to make stuff”. We can use materials like arcade cabinet, cabinet saw, circular saw, clamp, hinges, etc. Most of these materials can be bought online. This game machine may cost high.
+**[Arcade Cabinet Build](https://www.youtube.com/watch?v=K3QXLQ1UXqs&start_radio=1&list=RDQMtuttpJc13lE)** This is the video of making a game machine obtained from a YouTube channel “I like to make stuff”. We can use materials like arcade cabinet, cabinet saw, circular saw, clamp, hinges, etc. Most of these materials can be bought online. This game machine may cost high.
 
 ### Journals and Books
 
-a)The Encyclopedia of Arcade Video Games  
-this book gives the information about the colorful arcades of the 1970s and '80s. More than 600 photos present the dot-munching PAC MAN, bomb-dropping SPACE INVADERS, and other favorites. Nostalgic baby boomers have made arcade video games one of the hottest collectibles around.
-
+**The Encyclopedia of Arcade Video Games** This book gives the information about the colorful arcades of the 1970s and '80s. More than 600 photos present the dot-munching PAC MAN, bomb-dropping SPACE INVADERS, and other favorites. Nostalgic baby boomers have made arcade video games one of the hottest collectibles around.
 
 Originally published: 2004
-
 
 Author: Bill Kurtz   
 
