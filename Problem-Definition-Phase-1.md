@@ -60,19 +60,11 @@ To attract people|0|0|0|0|-|0
 
 Rank the objectives in order of decreasing value of importance and the list is:
 
-1.The machine should be safe to use. 
- 
-
-2.Machine should offer challenging gameplay.
-
-
-3.Game machine should be portable.
-
-
-4.The cost of the machine should cost less as compared to the cost of other game machines in the market.
-
-
-5.The game machine should attract many people in the gaming zone.
+1. The machine should be safe to use. 
+2. Machine should offer challenging gameplay.
+3. Game machine should be portable.
+4. The cost of the machine should cost less as compared to the cost of other game machines in the market.
+5. The game machine should attract many people in the gaming zone.
 
 
 ### Problem definition version 1.1
