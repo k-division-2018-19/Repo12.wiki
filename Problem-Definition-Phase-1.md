@@ -51,7 +51,7 @@ SL NO.|OBJECTIVES
 Priority among various objects is set through a technique called Pair-wise Comparison Chart(PCC)
 
 OBJECTIVE|Safety of user|Machine should offer challenging gameplay|Game machine should be portable|Cost of machine should be competitive|To attract people|TOTAL
--|-|-|-|-|-
+-|-|-|-|-|-|-
 Safety of user|-|1|1|1|1|4
 Machine should offer challenging gameplay|0|-|1|1|1|3
 Game machine should be portable|0|0|-|1|1|2
