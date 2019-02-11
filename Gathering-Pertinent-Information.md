@@ -87,7 +87,16 @@ Finally, a few other toys and gimmicks are added, such as toy villains and other
 
                                Fig.2 An early pinball game without flippers
 
-### 2. 
+### 2. [Candy Claw Machine](https://youtu.be/b-9VEFsxreg)
+
+The video explains how to create Candy Claw Machine by using some simple components like Micro Servo Motor, Acrylic Sheet, evive, Breadboard, Jumper Cable, Joystick, and Stepper Motor Driver.
+
+[Here is the complete information of steps follwed.](https://www.instructables.com/id/Candy-Claw-Machine-Arduino-Based-Arcade-Game/)
+
+![Candy claw machine](https://img.grouponcdn.com/deal/123864a5d09a433fa1026715690f3930/30/v1/c700x420.jpg)
+                              
+                                              Fig.3 Candy Claw Machine
+
 
 ## DIY Projects
 
