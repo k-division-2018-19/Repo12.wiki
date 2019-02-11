@@ -16,7 +16,7 @@
 5|The machine should be manual or automatic?|It should be automatic.|Establish client's objective
 6|What should be the approximate cost of the machine?|It should be around Rs. 4000|Identify constraint
 7|Do you want to suggest approximate dimensions of the machine|Maximum 100  * 100 * 100 cubic cm.|Identify constraint
-8|What should be the weight of the machine?|Around 3-4 kgs|Identify constraint
+8|What should be the weight of the machine?|Around 4-5 kgs|Identify constraint
 9|Do you want multiplayer support?|Yes but not more than 2|Identify constraint
 10|Do you want the game to offer multiple rounds in a single game?|Yes|Identify function
 11|Do you want the game to be interactive?|Yes it should display messages|Identify function
@@ -40,62 +40,67 @@ Step 1:Prepare a list of design objectives
 
 SL NO.|OBJECTIVES
 -|-
-1|The game machine should be safe for the user.
-2|The machine should offer challenging game.
-3|The cost of the machine should be competitive.
-4|The game machine should be a portable one and shouldn't remain fixed to ground.
-
+1|The game offered by the gaming machine should attract many people in a Mall's gaming zone.
+2|The machine should offer challenging game of any genre that is specifically for children and teenager group.
+3|The game machine should weigh less and be compact enough to move it around the hall.
+4|The game machine should cost less as compared to other gaming machines in the market.
+5|The game machine should be safe for the user.
 
 ## 1.2 Prioritize the identified design objectives
 
 Priority among various objects is set through a technique called Pair-wise Comparison Chart(PCC)
 
-OBJECTIVE|Safety of user|Machine should offer challenging gameplay|Game machine should be portable|Cost of machine should be competitive|TOTAL
+OBJECTIVE|Safety of user|Machine should offer challenging gameplay|Game machine should be portable|Cost of machine should be competitive|To attract people|TOTAL
 -|-|-|-|-|-
-Safety of user|-|1|1|1|3
-Machine should offer challenging gameplay|0|-|1|1|2
-Game machine should be portable|0|0|-|1|1
-Cost of machine should be competitive|0|0|0|-|0
+Safety of user|-|1|1|1|1|4
+Machine should offer challenging gameplay|0|-|1|1|1|3
+Game machine should be portable|0|0|-|1|1|2
+Cost of machine should be competitive|0|0|0|-|1|1
+To attract people|0|0|0|0|-|0
 
 Rank the objectives in order of decreasing value of importance and the list is:
 
- 1.The machine should be safe to use. 
+1.The machine should be safe to use. 
  
 
- 2.Machine should offer challenging gameplay.
+2.Machine should offer challenging gameplay.
 
 
- 3.Game machine should be portable.
+3.Game machine should be portable.
 
 
- 4.The cost of the machine should be competitive.
+4.The cost of the machine should cost less as compared to the cost of other game machines in the market.
+
+
+5.The game machine should attract many people in the gaming zone.
 
 
 ### Problem definition version 1.1
 
 **Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:**
-To design a safe and portable game machine which offers challenging gameplay. It should be compact and portable and should have a competitive pricising.
+To design a safe and portable game machine which offers challenging gameplay. It should be compact and cost less as compared to the cost of other game machines in the market.
 
 ## 1.2 Identify constraints
 
 SL NO.|CONSTRAINTS
 -|-
-1.| The maximum cost invested for the game machine should be around Rs. 4000 .
-2.|The dimensions of the machine must be less than 100 * 100 * 100 cm^3.
-3.| The game machine should weigh less than 4-5 kgs. 
+1|The maximum cost invested for the game machine is 4000 rupees.
+2|The dimensions of the machine must be less than 100 * 100 * 100 cubic cm.
+3|The game machine should weigh around 4-5 kg. 
+4|The game machine should support maximum 2 players.
 
 ### Problem definition version 1.2
-
-To design a safe and portable game machine which offers challenging gameplay. It should be compact and portable and should have a competitive pricising.It should not cost more than Rs. 4000 .The dimensions of the machine should be less than 100 * 100 * 100 cm^3 and it should weigh less than 4-5 kgs.
+To design a safe and portable game machine which offers challenging gameplay. It should be compact and cost less as compared to the cost of other game machines in the market. It should not cost more than 4000 rupees. The dimensions of the machine should be less than 100 * 100 * 100 cubic cm and it should weigh less than around 4-5 kg. The game machine should support maximum 2 players.
 
 ## 1.3 Establish Functions
 
 SL NO.|FUNCTIONS
 -|-
-1.|To construct the game machine which offers multiple rounds in a single game.
-2.|The game should be interactive.
-3.|If a player wins the game would be able to play the next game for free (at max 5 consecutive times).
+1|The game machine offers multiple rounds in a single game.
+2|The game should be interactive (display messages).
+3|If a player wins the game he/she would be able to play the next game for free (at max 5 consecutive times).
+4|The machine should indicate when the game is over by means of some buzzer.
 
 ### Problem definition version 1.3
+To design a safe and portable game machine which offers challenging gameplay. It should be compact and cost less as compared to the cost of other game machines in the market. It should not cost more than 4000 rupees. The dimensions of the machine should be less than 100 * 100 * 100 cubic cm and it should weigh less than around 4-5 kg. The game machine should support maximum 2 players. The game machine offers multiple rounds in a single game. The game machine displays appropriate messages and indicates when the game is over by means of buzzer. If a player wins the game he/she would be able to play the next game for free (at max 5 consecutive times).
 
-To design a safe and portable game machine which offers challenging gameplay. It should be compact and portable and should have a competitive pricising.It should not cost more than Rs. 4000 .The dimensions of the machine should be less than 100 * 100 * 100 cm^3 and it should weigh less than 4-5 kgs.The machine should offer multiple rounds in a single game. The machine should be interactive. If a player wins a game, he would get to play the next game for free(at max 5 consecutive times). 
