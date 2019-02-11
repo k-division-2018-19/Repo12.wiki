@@ -89,60 +89,20 @@ Finally, a few other toys and gimmicks are added, such as toy villains and other
 
 ### 2. 
 
-4]Asteroids:-	1979	Atari's most successful coin-operated game. It is one of the first to allow players to enter their initials for a high score.
+## DIY Projects
 
+### 1. [Arduino Projects](https://youtu.be/QUQta4f_87E) 
 
-5]Battle zone:-	1980	Custom cabinet with novel dual-joystick controls, using two 2-way joysticks for movement, and periscope-like viewer. Early use of first-person pseudo 3-D vector graphics. It is widely considered the first virtual reality arcade game. Also used as the basis for a military simulator.
+Here we find various ideas that give steps in building a gaming machine. 
 
-9]Pac-Man:-	1980		One of the most popular and influential games, it had the first gaming mascot, established maze chase genre, opened gaming to female audiences, and introduced power-ups and cutscenes. 
- 
+### 2. [Gumball Game Machine](https://youtu.be/wlBDWM9Ci3A)
 
-**3.3 DIY**
+This video shows making of a gumball game machine made of simple materials like cardboard, 9v battery, DC motor, electric wire and battery connector wire, rubber band, ice-cream stick, BBQ bamboo stick and chopstick, Coca Cola can and plastic book cover. It costs very less.
 
-**Instructables.com**
+### 3. [Arcade Game](https://youtu.be/eAzB_x1HEsU)
 
-1. Pick a cabinet:- 
-![](https://cdn.instructables.com/FHS/7KXA/H742YSKR/FHS7KXAH742YSKR.LARGE.jpg?auto=webp&width=525)
+To make this cardboard arcade game we need cardboard, popsicle sticks, syringes, pipes and toys. Capital required in making this game is quite less.
 
-The first obvious choice is to build one from scratch. This offers the biggest set of positive and negative factors. For one you can make it custom to whatever size or shape that you want. 
-
-2. Strip down:-
-![](https://cdn.instructables.com/F2L/PRCS/H742YSKY/F2LPRCSH742YSKY.LARGE.jpg?auto=webp&width=933)
-
- Start by stripping down everything After you get everything pulled apart start rebuilding.
-
-3. Decide on Monitor Mounting:-
-![](https://cdn.instructables.com/FC3/4FR4/H742YSL4/FC34FR4H742YSL4.LARGE.jpg?auto=webp&width=525)
-
- Many purists will only use arcade monitors - they are heavy, bulky and expensive; but they give you an authentic crappy look that will magically transport you right back to the eighties. 
-We can opt for a monitor and not a TV because we can power on and off with the computer.
-
-4. Build a Control Deck:-
-![](https://cdn.instructables.com/F69/YDB0/H742YSL8/F69YDB0H742YSL8.LARGE.jpg?auto=webp&width=933)
-
-  Design the original clamp system so that we can build multiple decks with different control schemes and switch them out.
-
-5. Controls
-![](https://cdn.instructables.com/FLX/EVAM/H742YSLB/FLXEVAMH742YSLB.LARGE.jpg?auto=webp&width=800)
-
-
-6. Monitor, Bezel, Acrylic/Glass:-
-![](https://cdn.instructables.com/F92/FXI6/H742YSKD/F92FXI6H742YSKD.LARGE.jpg?auto=webp&width=933)
-
- Many purists will tell the only way to make a REAL arcade is to by a real arcade monitor. It's the only way to get games to have authentic looking scan lines.
-
-7. Internals:- 
-
-![](https://cdn.instructables.com/FB1/XYIS/H742YSKJ/FB1XYISH742YSKJ.LARGE.jpg)
-Power strip:remote controls, battery backups, and other cool features.
-
-PC / Console:Install either a game system or PC into your cabinet or build one yourself or find someone to build it custom for you.
-
-**Youtube**
-1. [DIY Gumball Game Machine](https://youtu.be/wlBDWM9Ci3A) 
- In this video show you how to make gumball game machine from cardboard.
-
-2. [Claw Machine](https://youtu.be/eAzB_x1HEsU)
 
 **3.4]Components and Subcomponents**
 
