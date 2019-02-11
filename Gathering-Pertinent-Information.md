@@ -12,6 +12,10 @@ Gaming machine, also known as arcade/coin operated machine that offers a game. T
 Few examples of gaming machine are claw crane (a type of arcade game), slot machine (casino gambling machine), arcade game (coin operated entertainment gaming machine), pinball (type of arcade game), etc.
 
 The gaming machine can offer different genre of games such as action, adventure, arcade, board, cards, casino, casual, educational, music, puzzle, racing, strategy, shooting, word, etc. The gaming machines at malls, restaurants and supermarkets are usually meant for children, teenagers and family.
+
+![Gaming Machine](https://i.pinimg.com/originals/de/4a/4c/de4a4cd91d34d40ffdc9461d0c15ae44.png)
+
+                                   Fig.1 Gaming machine
  
 ## Information Sources 
 
@@ -61,7 +65,7 @@ Genre: Young adult non-fiction
 
 **3. Replay: The History of Video Games**
 
-Multiple journalists praised the book's treatment of European game history, which had been neglected in previous works,and criticized its organizational structure.At the time of its release, Chris Baker of Wired wrote that Replay was the most thorough and comprehensive history of the subject. Colin Moriarty of IGN noted the book's generalist position in relation to other game histories, as of 2014. He added that Donovan's thoroughness made for an interesting story about the industry's humble origins. Moriarty appreciated Donovan's approach to the European computer-centric and pre-console history as a departure from the litany of publications on early American companies and Japan's entry into the American market.
+Multiple journalists praised the book's treatment of European game history, which had been neglected in previous works and criticized its organizational structure. At the time of its release, Chris Baker of Wired wrote that Replay was the most thorough and comprehensive history of the subject. Colin Moriarty of IGN noted the book's generalist position in relation to other game histories, as of 2014. He added that Donovan's thoroughness made for an interesting story about the industry's humble origins. Moriarty appreciated Donovan's approach to the European computer-centric and pre-console history as a departure from the litany of publications on early American companies and Japan's entry into the American market.
 
 Originally published: 20 April 2010
 
@@ -79,8 +83,11 @@ After the main construction is processed, it then comes down to fitting a few la
 
 Finally, a few other toys and gimmicks are added, such as toy villains and other small themed characters. Once everything is tested and seems to be running alright, the playfield is set on top of the lower box. The lower box on computerized games is essentially empty. On older electromechanical games, the entire floor of the lower box was used to mount custom relays and special scoring switches, making older games much heavier. To protect the top of the playfield, a tempered glass window is installed, secured by a metal bar that is locked into place. The expensive, unique, painted vertical back glass is fragile. The back glass covers the custom microprocessor boards on newer games, or electromechanical scoring wheels on older games.
 
-3]Lunar Lander:-	1979	Arcade version of an earlier minicomputer game concept. First Atari coin-op to use vector graphics.
+![An early pinball game without flippers](https://upload.wikimedia.org/wikipedia/commons/0/01/Flipper1948.jpg)
 
+                               Fig.2 An early pinball game without flippers
+
+### 2. 
 
 4]Asteroids:-	1979	Atari's most successful coin-operated game. It is one of the first to allow players to enter their initials for a high score.
 
