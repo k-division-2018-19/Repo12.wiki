@@ -13,7 +13,7 @@ Few examples of gaming machine are claw crane (a type of arcade game), slot mach
 
 The gaming machine can offer different genre of games such as action, adventure, arcade, board, cards, casino, casual, educational, music, puzzle, racing, strategy, shooting, word, etc. The gaming machines at malls, restaurants and supermarkets are usually meant for children, teenagers and family.
 
-![Gaming Machine](https://i.pinimg.com/originals/de/4a/4c/de4a4cd91d34d40ffdc9461d0c15ae44.png)
+![Gaming Machine](https://images-na.ssl-images-amazon.com/images/I/71bCyCwVJ6L._SX425_.jpg)
 
                                    Fig.1 Gaming machine
  
@@ -112,4 +112,19 @@ This video shows making of a gumball game machine made of simple materials like 
 
 To make this cardboard arcade game we need cardboard, popsicle sticks, syringes, pipes and toys. Capital required in making this game is quite less.
 
+## Components and Sub components
 
+To build a game machine the following components are necessary:
+
+1. Cabinet
+2. Arduino
+3. Wiring
+4. Flashing lights
+5. Joystick
+6. Stepper motor drive
+7. Jumper cables
+
+Sl No.|Components/Parts used|Mechanisms/Working principle identified|Links
+-|-|-|-
+1|Cabinet|It is the housing within which game machine's electronic hardware resides|[https://en.wikipedia.org/wiki/Arcade_cabinet](https://en.wikipedia.org/wiki/Arcade_cabinet)
+2|Arduino|The arduino board is a micro controller used  for building digital devices and interactive objects that can sense and control both physically and digitally|[https://en.wikipedia.org/wiki/Arduino#Applications](https://en.wikipedia.org/wiki/Arduino#Applications)
