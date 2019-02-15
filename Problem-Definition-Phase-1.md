@@ -18,7 +18,7 @@
 7|Do you want to suggest approximate dimensions of the machine|Maximum 100  * 100 * 100 cm.|Identify constraint
 8|What should be the weight of the machine?|Around 4-5 kgs|Identify constraint
 9|Do you want multiplayer support?|No|Identify constraint
-10|Each round should be of less than 5 minutes|Identify constraint
+10|Do you want any time limit for each round?|Each round should be of less than 5 minutes|Identify constraint
 11|Do you want the machine to play some kind of background music while game is running?|Yes|Identify function
 12|Do you want the game to be interactive?|Yes it should display messages|Identify function
 13|What should happen if the player wins?|He should get another chance to play the game for free but not more than 5 consecutive games|Identify function
