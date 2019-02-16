@@ -131,3 +131,15 @@ Sl No.|Components/Parts used|Mechanisms/Working principle identified|Links
 3|Joystick|A joystick is an input device consisting of a stick that pivots on a base and reports its angle or direction to the device it is controlling|[https://en.wikipedia.org/wiki/Joystick](https://en.wikipedia.org/wiki/Joystick)
 4|Stepper motor|It divides a full rotation into a number of equal steps. The motor's position can be commanded to move and hold at one of these steps.|[https://en.wikipedia.org/wiki/Stepper_motor](https://en.wikipedia.org/wiki/Stepper_motor)
 5|Jumper cables|These wires are used to transfer electrical signals between two points in a circuit. The wires can either be used to modify circuits or to diagnose problems within a circuit.|[https://www.reference.com/technology/jumper-wire-893b2d7c5b8f447d](https://www.reference.com/technology/jumper-wire-893b2d7c5b8f447d)
+
+## Cost Estimation
+
+Sl No.|Component|Price(in rupees)
+-|-|-
+1|Cabinet|1,130
+2|Arduino|900
+3|Wiring|
+4|Flashing lights|
+5|Joystick|
+6|Stepper Motor|100
+7|Jumper cables|
