@@ -128,3 +128,5 @@ Sl No.|Components/Parts used|Mechanisms/Working principle identified|Links
 -|-|-|-
 1|Cabinet|It is the housing within which game machine's electronic hardware resides|[https://en.wikipedia.org/wiki/Arcade_cabinet](https://en.wikipedia.org/wiki/Arcade_cabinet)
 2|Arduino|The arduino board is a micro controller used  for building digital devices and interactive objects that can sense and control both physically and digitally|[https://en.wikipedia.org/wiki/Arduino#Applications](https://en.wikipedia.org/wiki/Arduino#Applications)
+3|Joystick|A joystick is an input device consisting of a stick that pivots on a base and reports its angle or direction to the device it is controlling|[https://en.wikipedia.org/wiki/Joystick](https://en.wikipedia.org/wiki/Joystick)
+4|Stepper motor|
