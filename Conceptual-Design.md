@@ -38,3 +38,5 @@ Winning the game multiple times|Provide extra chances for winning the game
 # Concepts
 
 ![](![img-20190219-wa0005](https://user-images.githubusercontent.com/47099519/52998396-3c462e00-3449-11e9-8211-04abc3d5702d.jpg))
+
+![](![img-20190219-wa0005](https://user-images.githubusercontent.com/47099519/52998695-f342a980-3449-11e9-81d9-e8ea0cd77045.jpg))
