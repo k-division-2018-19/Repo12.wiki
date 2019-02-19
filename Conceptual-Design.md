@@ -43,3 +43,5 @@ Background music|Small speakers|Buzzers|Beep sound
 
 
 # Concepts
+
+![](![img-20190219-wa0006](https://user-images.githubusercontent.com/47099519/52999462-dd35e880-344b-11e9-8316-c62009416f26.jpg))
