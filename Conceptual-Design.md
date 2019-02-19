@@ -38,6 +38,9 @@ Winning the game multiple times|Provide extra chances for winning the game
 
 # Glass Box Representation
 
+
+![screenshot 45](https://user-images.githubusercontent.com/47078151/53001132-f3de3e80-344f-11e9-9e13-151e0dad4213.png)
+
 # Morphological Chart
 
 Function|Mean 1|Mean 2|Mean 3
