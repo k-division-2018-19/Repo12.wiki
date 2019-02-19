@@ -7,6 +7,21 @@ Displaying messages
 
 # User Interaction - System behavior
 
+Steps|User  Interactions|System Actions
+-|-|-
+
+
+Steps|User  Interactions|System Actions
+-|-|-
+
+
+Steps|User  Interactions|System Actions
+-|-|-
+
+
+Steps|User  Interactions|System Actions
+-|-|-
+
 # Functional Tree
 
 # Glass Box Representation
