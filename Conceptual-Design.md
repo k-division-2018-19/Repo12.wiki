@@ -29,7 +29,7 @@ Winning the game multiple times|Provide extra chances for winning the game
 
 # Functional Tree
 
-
+![](![screenshot 44](https://user-images.githubusercontent.com/47078151/52998161-91ce0b00-3448-11e9-90d9-b6730202e4d9.png))
 
 # Glass Box Representation
 
