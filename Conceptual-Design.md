@@ -53,11 +53,11 @@ Background music|Small speakers|Buzzers|Beep sound
 
 ![img-20190219-wa0006](https://user-images.githubusercontent.com/47099519/52999462-dd35e880-344b-11e9-8316-c62009416f26.jpg)
 
-**Pac-Man **
+**Pac-Man**
 
 ![img-20190219-wa0005](https://user-images.githubusercontent.com/47099519/52999737-9268a080-344c-11e9-83c6-3558fdf95690.jpg) 
 
-**Tic-Tac-Toe
+**Tic-Tac-Toe**
 
 ![img-20190219-wa0003](https://user-images.githubusercontent.com/47099519/52999854-e2dffe00-344c-11e9-90ff-304c741535ae.jpg)
 
