@@ -24,6 +24,7 @@ User  Interactions|System Actions
 Take user input through buttons|The game should respond to input provided by user
 Giving input to play,pause or exit game|Start, end,play or pause the game according to the command provided
 -|Play background music while the game is running
+Exiting the game|Display player score
 Winning the game multiple times|Provide extra chances for winning the game
 
 # Functional Tree
