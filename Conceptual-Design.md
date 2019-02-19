@@ -3,24 +3,28 @@ To design a portable game machine which offers challenging gameplay. It should b
 # Black Box Representation
 # List of Functions
 Interacting with the user
-Displaying messages
+
+Displaying messages  
+
+Multiple chances after winning 
+
+background music
+
+
+ 
+
+
+
+
 
 # User Interaction - System behavior
 
-Steps|User  Interactions|System Actions
--|-|-
-
-
-Steps|User  Interactions|System Actions
--|-|-
-
-
-Steps|User  Interactions|System Actions
--|-|-
-
-
-Steps|User  Interactions|System Actions
--|-|-
+User  Interactions|System Actions
+-|-
+Take user input through buttons|The game should respond to input provided by user
+Giving input to play,pause or exit game|Start, end,play or pause the game according to the command provided
+-|Play background music while the game is running
+Winning the game multiple times|Provide extra chances for winning the game
 
 # Functional Tree
 
