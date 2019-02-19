@@ -35,6 +35,11 @@ Winning the game multiple times|Provide extra chances for winning the game
 
 # Morphological Chart
 
+Function|Mean 1|Mean 2|Mean 3
+-|-|-|-
+Interact with user|Touch Screen|Keys|Joystick
+Displaying messeges|TFT Display|LED notification|-
+Background music|Small speakers|Buzzers|Beep sound
+
+
 # Concepts
-
-
