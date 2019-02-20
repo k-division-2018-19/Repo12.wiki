@@ -7,13 +7,15 @@ To design a portable game machine which offers challenging gameplay. It should b
 
 # List of Functions
 
-Interacting with the user
+Popping up of moler
 
-Displaying messages  
+Counting the number of Hits  
 
-Multiple chances after winning 
+Displaying score
 
-background music
+Indicating start and end of game
+
+End of game after 5 misses
 
 
  
