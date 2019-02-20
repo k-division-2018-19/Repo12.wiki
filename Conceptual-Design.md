@@ -7,7 +7,7 @@ To design a portable game machine which offers challenging gameplay. It should b
 
 # List of Functions
 
-Popping up of moler
+Popping up of moles
 
 Counting the number of Hits  
 
@@ -28,28 +28,27 @@ End of game after 5 misses
 
 User  Interactions|System Actions
 -|-
-Take user input through buttons|The game should respond to input provided by user
-Giving input to play,pause or exit game|Start, end,play or pause the game according to the command provided
--|Play background music while the game is running
-Exiting the game|Display player score
-Winning the game multiple times|Provide extra chances for winning the game
+Take user input through buttons to start game|The game should start when the command is given
+Hitting the mole|Calculate the score and display
+Missing the mole|Calculate the number of tries left
+Hitting the moles multiple times|Continue the game until misses exceed given limit
 
 # Functional Tree
 
-![screenshot 44](https://user-images.githubusercontent.com/47078151/52998161-91ce0b00-3448-11e9-90d9-b6730202e4d9.png)
+![screenshot 47](https://user-images.githubusercontent.com/47078151/53118550-5bd97580-3573-11e9-9b2d-0fca1278124b.png)
 
 # Glass Box Representation
 
 
-![screenshot 45](https://user-images.githubusercontent.com/47078151/53001132-f3de3e80-344f-11e9-9e13-151e0dad4213.png)
+![screenshot 48](https://user-images.githubusercontent.com/47078151/53120743-8aa61a80-3578-11e9-8d1b-219f631deec4.png)
 
 # Morphological Chart
 
 Function|Mean 1|Mean 2|Mean 3
 -|-|-|-
-Interact with user|Touch Screen|Keys|Joystick
-Displaying messeges|TFT Display|LED notification|-
-Background music|Small speakers|Buzzers|Beep sound
+TAKING INPUT|Buttons|Keys|Joystick
+DISPLAYING MESSAGES|TFT Display|LED notification|Touch Screen
+RECORD OF GAME|LED's|Screen|-
 
 
 # Concepts 
