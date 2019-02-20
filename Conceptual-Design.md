@@ -46,9 +46,10 @@ Hitting the moles multiple times|Continue the game until misses exceed given lim
 
 Function|Mean 1|Mean 2|Mean 3
 -|-|-|-
-TAKING INPUT|Buttons|Keys|Joystick
-DISPLAYING MESSAGES|TFT Display|LED notification|Touch Screen
-RECORD OF GAME|LED's|Screen|-
+POPPING UP OF MOLES|Using linkages|Motors|Springs
+USER INPUT|Touch Screen|Push Buttons|Styllus
+SENSING|Pressure sensors|IR sensors|Push Buttons
+DISPLAY|TFT Display|LED's|Touchscreen panel
 
 
 # Concepts 
