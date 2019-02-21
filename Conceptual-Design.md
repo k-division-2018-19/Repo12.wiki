@@ -54,10 +54,10 @@ DISPLAY|TFT Display|LED's|Touchscreen panel
 
 # Concepts 
 
-![img_20190221_192359](https://user-images.githubusercontent.com/47099519/53174433-cdff9800-360f-11e9-882a-653864786033.jpg)
+![img_20190221_192359](https://user-images.githubusercontent.com/47099519/53175246-8f6add00-3611-11e9-915d-16faf4f18d2e.jpg)
 
-![img_20190221_192324](https://user-images.githubusercontent.com/47099519/53174819-b1b02b00-3610-11e9-9cb8-cf6a1c33002a.jpg)
+![img_20190221_192324](https://user-images.githubusercontent.com/47099519/53175258-972a8180-3611-11e9-8960-f59411bf2679.jpg)
 
-![img_20190221_192507](https://user-images.githubusercontent.com/47099519/53174847-becd1a00-3610-11e9-801b-8d7100d4fcee.jpg)
+![img_20190221_192507](https://user-images.githubusercontent.com/47099519/53175277-9f82bc80-3611-11e9-8193-9356b87414b3.jpg)
 
-![img_20190221_192252](https://user-images.githubusercontent.com/47099519/53174884-cc829f80-3610-11e9-804d-79a3a36a6f64.jpg)
+![img_20190221_192252](https://user-images.githubusercontent.com/47099519/53175288-a6a9ca80-3611-11e9-91ee-7f6f3ed7adf8.jpg)
