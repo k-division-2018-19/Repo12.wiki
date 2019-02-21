@@ -54,19 +54,3 @@ DISPLAY|TFT Display|LED's|Touchscreen panel
 
 # Concepts 
 
-**Chrome Dino Game**
-
-![img-20190219-wa0006](https://user-images.githubusercontent.com/47099519/52999462-dd35e880-344b-11e9-8316-c62009416f26.jpg)
-
-**Pac-Man**
-
-![img-20190219-wa0005](https://user-images.githubusercontent.com/47099519/52999737-9268a080-344c-11e9-83c6-3558fdf95690.jpg) 
-
-**Tic-Tac-Toe**
-
-![img-20190219-wa0003](https://user-images.githubusercontent.com/47099519/52999854-e2dffe00-344c-11e9-90ff-304c741535ae.jpg)
-
-**Mario** 
-
-
-![img-20190219-wa0004](https://user-images.githubusercontent.com/47099519/53000075-7dd8d800-344d-11e9-8b87-948049470721.jpg)
