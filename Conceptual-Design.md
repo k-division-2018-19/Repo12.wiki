@@ -56,3 +56,8 @@ DISPLAY|TFT Display|LED's|Touchscreen panel
 
 ![img_20190221_192359](https://user-images.githubusercontent.com/47099519/53174433-cdff9800-360f-11e9-882a-653864786033.jpg)
 
+![img_20190221_192324](https://user-images.githubusercontent.com/47099519/53174819-b1b02b00-3610-11e9-9cb8-cf6a1c33002a.jpg)
+
+![img_20190221_192507](https://user-images.githubusercontent.com/47099519/53174847-becd1a00-3610-11e9-801b-8d7100d4fcee.jpg)
+
+![img_20190221_192252](https://user-images.githubusercontent.com/47099519/53174884-cc829f80-3610-11e9-804d-79a3a36a6f64.jpg)
