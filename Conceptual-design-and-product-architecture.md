@@ -2,7 +2,7 @@
 
 objective|weightage
 -|-
-Safety      |9
+Attractive      |9
 Portability |5 
 User friendly        |7
 Cost|6  
@@ -11,7 +11,7 @@ Cost|6
 
 Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4 
 -|-|-|-|-|-
-Safety|9|Datum||| 
+Attractive|9|Datum||| 
 Portability|5|Datum|||
 User friendly|7|Datum|||
 Cost|6|Datum|||
@@ -25,35 +25,45 @@ Total|||||
 
 Objective|Score|justification
 -|-|-
-||
-||
-||
-||
+attractive||
+Portability||
+User friendly||
+Cost||
 
 **Design 2:**
 
 Objective|Score|justification
 -|-|-
-|| 
-||
-|| 
-||
+Attractive|| 
+Portability||
+User friendly|| 
+Cost||
 
 **Design 3:**
 
 Objective|Score|justification
 -|-|-
-||
-||
-||
-|| 
+Attractive||
+Portability||
+User friendly||
+Cost|| 
 
 
 **Design 4:**
 
 Objective|Score|justification
 -|-|-
-||
-||
-||
-||
+Attractive||
+Portability||
+User friendly||
+Cost|| 
+
+
+**Identified sub-system list:** 
+
+Si.no| Sub System Name 
+-|- 
+1|
+2|
+3| 
+4| 
