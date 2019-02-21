@@ -3,7 +3,7 @@ To design a portable game machine which offers challenging gameplay. It should b
 
 # Black Box Representation
 
-![black box representation](https://user-images.githubusercontent.com/47099519/53000556-b0370500-344e-11e9-904f-a606bd272e18.png)
+![black box representation](https://user-images.githubusercontent.com/47099519/53175728-9ba36a00-3612-11e9-90d5-f32ab047eec8.png)
 
 # List of Functions
 
