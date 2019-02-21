@@ -53,11 +53,11 @@ DISPLAY|TFT Display|LED's|Touchscreen panel
 
 
 # Concepts 
-
+**Concept Design 1**
 ![img_20190221_192359](https://user-images.githubusercontent.com/47099519/53175246-8f6add00-3611-11e9-915d-16faf4f18d2e.jpg)
-
+**Concept Design 2**
 ![img_20190221_192324](https://user-images.githubusercontent.com/47099519/53175258-972a8180-3611-11e9-8960-f59411bf2679.jpg)
-
+**Concept Design 3**
 ![img_20190221_192507](https://user-images.githubusercontent.com/47099519/53175277-9f82bc80-3611-11e9-8193-9356b87414b3.jpg)
-
+**Concept Design 4**
 ![img_20190221_192252](https://user-images.githubusercontent.com/47099519/53175288-a6a9ca80-3611-11e9-91ee-7f6f3ed7adf8.jpg)
