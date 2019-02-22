@@ -63,6 +63,26 @@ Cost|1|Cost of construction would be less as the model is simple
  ![img_20190221_192324](https://user-images.githubusercontent.com/47099519/53175258-972a8180-3611-11e9-8960-f59411bf2679.jpg)
 
 
+**Functions and Sub-Functions**
+
+Functions|Sub-functions 
+-|- 
+Processing inputs|Start the game when command is given 
+-|sense if the hammer hits the mole 
+-|exit the game when command is provided 
+displaying the message|display start game,Pause,etc Message 
+-|Display score of current game
+-|display number of misses
+keeping record of game info|counting the score 
+-|counting number of misses
+-|counting number of rounds left in the game
+
+
+
+
+
+
+
 **Identified sub-system list:** 
 
 Si.no| Sub System Name 
