@@ -91,26 +91,26 @@ keeping record of game info|counting the score
 
 Si.no| Sub System Name 
 -|- 
-1|Input Processing Unit
+1|Input Unit
 2|Display Unit
 3|Calculating Unit 
 4|Processing Unit  
 
 # Interaction details: 
 
-## Interaction units: 
+## Input units: 
 
--|game processing units|displaying output unit|final score unit
+-|Display Unit|Calculating Unit|Processing Unit
 -|-|-|-
-Energy interaction||| 
+Energy interaction|-|| 
 Data interaction|||
 Material Interaction||| 
 spatial interaction|||
 
 
-## Game processing unit
+## Display Unit
 
--|game processing units|displaying output unit|final score unit
+-|Input Unit|Calculating Unit|Processing Unit
 -|-|-|-
 Energy interaction||| 
 Data interaction|||
@@ -118,9 +118,9 @@ Material Interaction|||
 spatial interaction||| 
 
 
-## Displaying output unit: 
+## Calculating Unit 
 
--|game processing units|displaying output unit|final score unit
+-|Input Unit|Display Unit|Processing Unit
 -|-|-|-
 Energy interaction||| 
 Data interaction|||
@@ -128,9 +128,9 @@ Material Interaction|||
 spatial interaction|||
 
 
-## Full score unit 
+## Processing Unit 
 
--|game processing units|displaying output unit|final score unit
+-|Input Unit|Display Unit|Calculating Unit
 -|-|-|-
 Energy interaction||| 
 Data interaction|||
