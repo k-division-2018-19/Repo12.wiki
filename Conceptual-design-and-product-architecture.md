@@ -90,4 +90,48 @@ Si.no| Sub System Name
 1|
 2|
 3| 
-4| 
+4|  
+
+#interaction details: 
+
+interaction units: 
+
+|game processing units|displaying output unit|final score unit
+-|-|-|-
+Energy interaction||| 
+Data interaction|||
+Material Interaction||| 
+spatial interaction|||
+
+
+**Game processing unit** 
+
+|game processing units|displaying output unit|final score unit
+-|-|-|-
+Energy interaction||| 
+Data interaction|||
+Material Interaction||| 
+spatial interaction||| 
+
+
+**Displaying output unit:** 
+
+|game processing units|displaying output unit|final score unit
+-|-|-|-
+Energy interaction||| 
+Data interaction|||
+Material Interaction||| 
+spatial interaction|||
+
+
+**full score unit** 
+
+
+|game processing units|displaying output unit|final score unit
+-|-|-|-
+Energy interaction||| 
+Data interaction|||
+Material Interaction||| 
+spatial interaction|||
+
+
