@@ -102,39 +102,39 @@ Si.no| Sub System Name
 
 -|Display Unit|Calculating Unit|Processing Unit
 -|-|-|-
-Energy interaction|-|| 
-Data interaction|||
-Material Interaction||| 
-spatial interaction|||
+Energy interaction|1|0|0 
+Data interaction|1|1|1
+Material Interaction|0|0|1 
+spatial interaction|0|0|0
 
 
 ## Display Unit
 
 -|Input Unit|Calculating Unit|Processing Unit
 -|-|-|-
-Energy interaction||| 
-Data interaction|||
-Material Interaction||| 
-spatial interaction||| 
+Energy interaction|1|0|0 
+Data interaction|1|1|1
+Material Interaction|0|0|0 
+spatial interaction|0|0|0 
 
 
 ## Calculating Unit 
 
 -|Input Unit|Display Unit|Processing Unit
 -|-|-|-
-Energy interaction||| 
-Data interaction|||
-Material Interaction||| 
-spatial interaction|||
+Energy interaction|0|1|1 
+Data interaction|1|1|0
+Material Interaction|0|1|1 
+spatial interaction|0|0|0
 
 
 ## Processing Unit 
 
 -|Input Unit|Display Unit|Calculating Unit
 -|-|-|-
-Energy interaction||| 
-Data interaction|||
-Material Interaction||| 
-spatial interaction|||
+Energy interaction|1|1|0 
+Data interaction|1|1|1
+Material Interaction|0|0|0 
+spatial interaction|0|0|0
 
 
