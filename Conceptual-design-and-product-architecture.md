@@ -2,20 +2,20 @@
 
 objective|weightage
 -|-
-Attractive      |9
-Portability |5 
-User friendly        |7
-Cost|6  
+Attractive      |4
+Portability |2
+User friendly        |3
+Cost|1 
 
 **Pugh Chart**
 
 Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4 
 -|-|-|-|-|-
-Attractive|9|Datum||| 
-Portability|5|Datum|||
-User friendly|7|Datum|||
-Cost|6|Datum|||
-+Score|||||
+Attractive|4|Datum|0|--|- 
+Portability|2|Datum|0|+|-
+User friendly|3|Datum|++|--|-
+Cost|1|Datum|+|++|+
++Score||0|||
 -Score|||||
 Total|||||
 
