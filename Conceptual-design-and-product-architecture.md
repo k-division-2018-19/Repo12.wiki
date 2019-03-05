@@ -64,7 +64,7 @@ Cost|1|Cost of construction would be less as the model is simple
 
 ## Clustering Functions and sub-functions in function tree
 
-![screenshot 6 _li](https://user-images.githubusercontent.com/47474086/53225898-77419f00-369f-11e9-8f55-7ff541d49701.jpg) 
+![screenshot 49 _li](https://user-images.githubusercontent.com/47078151/53788609-53f0dc80-3f48-11e9-88f4-4c9c47e82a02.jpg) 
 
 
 ## Functions and Sub-Functions
