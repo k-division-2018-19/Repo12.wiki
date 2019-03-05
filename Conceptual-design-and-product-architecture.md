@@ -73,7 +73,7 @@ Functions|Sub-functions
 -|- 
 Processing inputs|Start the game when command is given 
 -|sense if the hammer hits the mole 
--|exit the game when command is provided 
+-|exit the game when time limit exceeds 
 displaying the message|display start game,Pause,etc Message 
 -|Display score of current game
 -|display number of misses
