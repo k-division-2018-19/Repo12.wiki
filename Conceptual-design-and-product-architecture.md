@@ -60,7 +60,7 @@ Cost|1|Cost of construction would be less as the model is simple
 
 ## Selected Design
 
- ![img_20190221_192324](https://user-images.githubusercontent.com/47099519/53175258-972a8180-3611-11e9-8960-f59411bf2679.jpg)
+ ![IMG_20190308_142808](https://user-images.githubusercontent.com/47099519/54420244-7e544e00-472f-11e9-9b4e-e02caefd0f37.jpg)
 
 ## Clustering Functions and sub-functions in function tree
 
