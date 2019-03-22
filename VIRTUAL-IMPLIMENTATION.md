@@ -4,9 +4,15 @@
 
 ## Flow Chart:
 
-## Circuit Diagram 
+## Circuit Diagram :
 
-## Bill Of Materials
+## Bill Of Materials :
+
+**SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
+-|-|-|-|- 
+
+
+
 
 # SUB  SYSTEM 2: DISPLAY UNIT 
 
@@ -14,9 +20,13 @@
 
 ## Flow Chart:
 
-## Circuit Diagram 
+## Circuit Diagram :
 
-## Bill Of Materials
+## Bill Of Materials: 
+
+**SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
+-|-|-|-|- 
+
 
 
 
@@ -26,9 +36,13 @@
 
 ## Flow Chart:
 
-## Circuit Diagram 
+## Circuit Diagram:
 
-## Bill Of Materials
+## Bill Of Materials:
+
+**SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
+-|-|-|-|- 
+
 
 
 # SUB SYSTEM 4: PROCESSING UNIT
@@ -36,9 +50,12 @@
 
 ## 3D- Model: 
 
-
 ## Flow Chart:
 
-## Circuit Diagram 
+## Circuit Diagram:
 
-## Bill Of Materials
+## Bill Of Materials:
+
+
+**SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
+-|-|-|-|- 
