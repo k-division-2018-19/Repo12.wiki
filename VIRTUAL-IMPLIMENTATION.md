@@ -10,8 +10,11 @@
 
 **SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
 -|-|-|-|- 
-
-
+1|Micro controller|1|Arduino Mega 2560|-
+2|Switches|1|-|-
+3|Breadboard|1|-|-
+4|Momentery Push buttons|4|-|-
+5|DC motor|4|60 or 30 rpm|-
 
 
 # SUB  SYSTEM 2: DISPLAY UNIT 
