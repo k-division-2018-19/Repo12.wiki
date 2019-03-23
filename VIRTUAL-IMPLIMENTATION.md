@@ -15,6 +15,7 @@
 3|Breadboard|1|-|-
 4|Momentery Push buttons|4|-|-
 5|DC motor|4|60 or 30 rpm|-
+6|2 Channel Relay|4|-
 
 
 # SUB  SYSTEM 2: DISPLAY UNIT 
