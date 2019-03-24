@@ -2,9 +2,18 @@
 
 ## 3D- Model: 
 
+![Screenshot (57)](https://user-images.githubusercontent.com/47078151/54878940-4cdb3100-4e59-11e9-806e-30fda226ee5b.png)
+
+
 ## Flow Chart:
 
+![WhatsApp Image 2019-03-23 at 12 05 18 PM](https://user-images.githubusercontent.com/47078151/54878968-b9eec680-4e59-11e9-895f-ad7257c7b249.jpeg)
+
+
 ## Circuit Diagram :
+
+![WhatsApp Image 2019-03-23 at 12 06 10 PM](https://user-images.githubusercontent.com/47078151/54878960-9fb4e880-4e59-11e9-8e89-e3bf452c3ea0.jpeg)
+
 
 ## Bill Of Materials :
 
