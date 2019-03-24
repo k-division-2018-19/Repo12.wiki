@@ -54,11 +54,23 @@
 
 # SUB SYSTEM 3:  CALCULATING UNIT
 
-## 3D- Model: 
+## 3D- Model:
+
+![Screenshot (63)](https://user-images.githubusercontent.com/47078151/54880319-8f0c6e80-4e69-11e9-9c1e-4799e2bb3ddf.png)
+### CALCULATING NUMBER OF HITS TO COUNT THE SCORE 
+![Screenshot (64)](https://user-images.githubusercontent.com/47078151/54880437-908a6680-4e6a-11e9-8757-eb591d91db5e.png)
+
 
 ## Flow Chart:
 
+![WhatsApp Image 2019-03-22 at 9 38 44 AM](https://user-images.githubusercontent.com/47078151/54880518-5c637580-4e6b-11e9-8c82-9d6e4e9f07e0.jpeg)
+
+
+
 ## Circuit Diagram:
+
+![WhatsApp Image 2019-03-22 at 9 46 03 AM](https://user-images.githubusercontent.com/47078151/54880537-79984400-4e6b-11e9-8bb9-f361aba11c8a.jpeg)
+
 
 ## Bill Of Materials:
 
@@ -72,9 +84,19 @@
 
 ## 3D- Model: 
 
+![Screenshot (59)](https://user-images.githubusercontent.com/47078151/54879961-8a45bb80-4e65-11e9-912b-6ffba19ca6ae.png)
+
+
 ## Flow Chart:
+![Screenshot (62)](https://user-images.githubusercontent.com/47078151/54880067-a85feb80-4e66-11e9-8a64-6942db9615b7.png)
+![Screenshot (61)](https://user-images.githubusercontent.com/47078151/54880031-4dc68f80-4e66-11e9-97b0-fad28d3471aa.png)
+
 
 ## Circuit Diagram:
+
+![WhatsApp Image 2019-03-18 at 9 43 25 PM](https://user-images.githubusercontent.com/47078151/54880145-c548ee80-4e67-11e9-903b-6bd18cdbe0e2.jpeg)
+
+
 
 ## Bill Of Materials:
 
