@@ -7,7 +7,8 @@
 
 ## Flow Chart:
 
-![WhatsApp Image 2019-03-23 at 12 05 18 PM](https://user-images.githubusercontent.com/47078151/54878968-b9eec680-4e59-11e9-895f-ad7257c7b249.jpeg)
+![FLOWCHART](https://user-images.githubusercontent.com/47474086/54931691-81c1b380-4f3f-11e9-814b-36afa248a262.PNG)
+
 
 
 ## Circuit Diagram :
