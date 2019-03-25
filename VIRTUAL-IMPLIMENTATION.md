@@ -19,8 +19,11 @@
 
 **SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
 -|-|-|-|- 
-
-
+1|Arduino mega 2560|1|Microcontoller|-
+2|Breadboard|1|-|-
+3|Momentary push buttons|4|-|-
+4|Switch|1|-|-
+5|Resistors|6|-|-
 
 
 # SUB  SYSTEM 2: DISPLAY UNIT 
