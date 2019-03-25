@@ -52,7 +52,7 @@
 **SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
 -|-|-|-|- 
 1|Arduino mega 2560|1|Microcontroller|-
-2|Display|1|-|-
+2|LCD|1|-|-
 3|Momentary push buttons|4|-|-
 4|Breadboard|1|-|-
 5|
@@ -81,8 +81,10 @@
 
 **SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
 -|-|-|-|- 
-
-
+1|Arduino mega 2560|1|Microcontroller|-
+2|2 Channel relay|2|-|-
+3|LCD|1|-|-
+4|
 
 # SUB SYSTEM 4: PROCESSING UNIT
 
