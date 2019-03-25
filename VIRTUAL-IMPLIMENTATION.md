@@ -110,3 +110,8 @@
 
 **SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
 -|-|-|-|- 
+1|Arduino mega 2560|1|Microcontroller|-
+2|2 Chanell relay|2|-|-
+3|Momentery push buttons|1|-|-
+4|
+5|
