@@ -12,8 +12,7 @@
 
 ## Circuit Diagram :
 
-![WhatsApp Image 2019-03-23 at 12 06 10 PM](https://user-images.githubusercontent.com/47078151/54878960-9fb4e880-4e59-11e9-8e89-e3bf452c3ea0.jpeg)
-
+![ckt diagram of input processing unit](https://user-images.githubusercontent.com/47474086/54930802-ef6ce000-4f3d-11e9-8bcc-3a2a923741e8.PNG)
 
 ## Bill Of Materials :
 
