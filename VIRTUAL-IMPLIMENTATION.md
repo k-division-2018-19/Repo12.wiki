@@ -17,13 +17,8 @@
 
 ## Bill Of Materials :
 
-**SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
--|-|-|-|- 
-1|Arduino mega 2560|1|Microcontoller|-
-2|Breadboard|1|-|-
-3|Momentary push buttons|4|-|-
-4|Switch|1|-|-
-5|Resistors|6|-|-
+![Screenshot (65)](https://user-images.githubusercontent.com/47078151/54973919-051eeb80-4fb8-11e9-9709-b7f45f511b57.png)
+
 
 
 # SUB  SYSTEM 2: DISPLAY UNIT 
@@ -49,13 +44,6 @@
 ![Screenshot (56)](https://user-images.githubusercontent.com/47078151/54864166-3c538980-4d79-11e9-83d8-4a50acf7f699.png)
 
 
-**SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
--|-|-|-|- 
-1|Arduino mega 2560|1|Microcontroller|-
-2|LCD|1|-|-
-3|Momentary push buttons|4|-|-
-4|Breadboard|1|-|-
-5|
 
 # SUB SYSTEM 3:  CALCULATING UNIT
 
@@ -79,12 +67,7 @@
 
 ## Bill Of Materials:
 
-**SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
--|-|-|-|- 
-1|Arduino mega 2560|1|Microcontroller|-
-2|2 Channel relay|2|-|-
-3|LCD|1|-|-
-4|
+![Screenshot (66)](https://user-images.githubusercontent.com/47078151/54974700-ebcb6e80-4fba-11e9-9f26-96f6a2d944de.png)
 
 # SUB SYSTEM 4: PROCESSING UNIT
 
@@ -108,10 +91,4 @@
 ## Bill Of Materials:
 
 
-**SL.NO**|**COMPONENT/PART NAME**|**QUANTITY**|**PROPERTIES OF MATERIAL**|**FABRICATION PROCESS IF NEEDED** 
--|-|-|-|- 
-1|Arduino mega 2560|1|Microcontroller|-
-2|2 Chanell relay|2|-|-
-3|Momentery push buttons|1|-|-
-4|
-5|
+![Screenshot (67)](https://user-images.githubusercontent.com/47078151/54974996-cdb23e00-4fbb-11e9-839c-c9e6bc08e035.png)
