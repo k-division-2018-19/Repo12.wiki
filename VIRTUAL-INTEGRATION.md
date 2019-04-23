@@ -6,6 +6,7 @@
 
 ##   **FLOW CHART OF ENTIRE SYSTEM** 
 
+![Full system flow chart](https://user-images.githubusercontent.com/47099519/56600016-6ec10280-6615-11e9-9549-b39d8dd02a8c.png)
 
 
 ##   **CIRCUIT DIAGRAM OF ENTIRE SYSTEM** 
