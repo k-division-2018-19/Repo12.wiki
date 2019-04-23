@@ -1,4 +1,4 @@
-# **Sub-system 1** 
+# **Sub-system 1:-Input processing units** 
 
 **Fabrication plan** 
 
@@ -13,7 +13,7 @@
 
 
 
-# **Sub-system 2** 
+# **Sub-system 2:-Display unit** 
 
 **Fabrication plan** 
 
@@ -30,7 +30,7 @@
 
 
 
-# **Sub-system 3** 
+# **Sub-system 3:-Calculating Unit** 
 
 
 
@@ -50,7 +50,7 @@
 
 
 
-# **Sub-system 4** 
+# **Sub-system 4:-Processing unit** 
 
 
 
