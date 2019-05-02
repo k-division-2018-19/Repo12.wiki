@@ -5,13 +5,12 @@
 To display the messages like start the game or displaying the score of the game  
 
 # Fabrication plan  
-The display is an LCD screen which is bolted on the wooden plank and is fixed with screws,the  l
-
+The display is an LCD screen which is bolted on the wooden plank and is fixed with screws. The LCD screen is connected to Arduino . The connections are made on the LCD by soldering the jumper wire pins. 
 
 
 
 # Interaction aspect details
-
+The LCD screen interacts with processing and calculating sub systems of the gaming machine.AT the beginning screen displays start the game ,when hammer hits the mole score displays as '1' and goes on incrementing as user gets the successes 
 
 
 # Program 
