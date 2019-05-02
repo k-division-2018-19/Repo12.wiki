@@ -1,11 +1,15 @@
 # Processing Unit
+![Screenshot (59)](https://user-images.githubusercontent.com/47078151/54879961-8a45bb80-4e65-11e9-912b-6ffba19ca6ae.png)
+
+
 
 # Fabrication plan 
+The moles are made of PVC pipes and the pipes connected to the links and the links are made of thin long pieces of wood sheets, to stabilize the mole metal sheet is used which  has been rounded up into a slightly bigger diameter than the mole so that it moves freely the links are attached to the gear which is attached to the DC motor so that the moles go up and down and there are four Dc motors and each motor is connected to the relay which helps in controlling the motor,and the moles are programmed to pop up randomly using random function so that its a fair Game and the user has fun.
 
 
 
 # Interaction aspect details
-
+This sub-system is initialized by the start button in input sub-system .The DC motors are programmed through relay module to work randomly due to which the moles pops up randomly if the player hits the mole successfully, the score is counted and displayed on the LCD screen. if the user fails to hit the mole there is no count of the score.The game ends if the user fails to hit the moles five times consecutively or the whole game ends in three minutes.
 
 
 # Program 
