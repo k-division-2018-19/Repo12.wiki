@@ -16,3 +16,6 @@ This sub-system is initialized by the start button in input sub-system .The DC m
 
 
 # Built sub-system photo 
+
+![IMG_20190502_154201](https://user-images.githubusercontent.com/47099519/57069148-6477c600-6cf1-11e9-806d-f08789a08140.jpg)
+
