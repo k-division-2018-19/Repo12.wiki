@@ -1,6 +1,6 @@
 ##  **IMAGE ASSEMBLY OF ENTIRE SYSTEM** 
  
-
+![Screenshot (82)](https://user-images.githubusercontent.com/47078151/57307984-215b8f80-7103-11e9-8820-445be8d3799b.png)
 
 
 
