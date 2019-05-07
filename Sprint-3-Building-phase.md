@@ -6,7 +6,7 @@
 # Fabrication plan 
 The moles are made of PVC pipes and the pipes are connected to the links, these links are made of thin pieces of wooden sheets 10cm long. To stabilize the mole, metal sheet is used which  has been rounded up into a slightly bigger diameter than the mole so that it moves freely. The links are attached to the gear of 5cm diameter which is attached to the DC motor.Each mole is connected to an individual DC motor and each motor is connected to the relay which helps in controlling the motor. DC motor drives the moles. The moles are programmed to pop up randomly using random function so that its a fair game and the user has fun.
 
-# Interaction aspect details
+# Interaction aspect Details
 This sub-system is initialized by the start button in input sub-system. The DC motors are programmed through relay module to work randomly, due to which the moles pops up randomly. If the player hits the mole successfully, the score is counted and displayed on the LCD screen. If the user fails to hit the mole, there is no change in the score but number of misses increases. The game ends if the user fails to hit the moles five times.
 
 
@@ -25,3 +25,4 @@ This sub-system is initialized by the start button in input sub-system. The DC m
 ![IMG_20190502_154201](https://user-images.githubusercontent.com/47099519/57069148-6477c600-6cf1-11e9-806d-f08789a08140.jpg)
 
 # Testing phase
+'Welcome' is displayed on the LCD screen and the message, 'start the game' is also displayed. When we press the start button, moles pop up randomly and automatically. This starts the game. When a mole is hit by the hammer, push button on top of the mole is pressed and in turn, the score increases and the appropriate score is displayed. Each time a successful hit is missed,number of misses increments. 
