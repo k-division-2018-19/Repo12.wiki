@@ -13,9 +13,10 @@ Start button initializes the game and processing unit.When hammer hits the push 
 
 # Program
 
+![Screenshot (74)](https://user-images.githubusercontent.com/47078151/57301736-5235c780-70f7-11e9-86b1-ec831c363777.png)
+
 
 # Built Sub system Photo  
-
 
 
 
