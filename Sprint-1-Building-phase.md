@@ -5,7 +5,7 @@
 
 Start button ,Push buttons and hammer are input units 
 # Fabrication Plan  
-Start  button is placed on the edge of the foam sheet.Push buttons are on top of each moles, moles are made using PVC pipes and top of the mole is made using foam sheet.Hammer is made of PVC pipes and foam sheet.
+Start  button is placed on the edge of the foam sheet which is fabricated by soldering it with single strand wire and fixed on the foam sheet using glue gun.Push buttons are on top of each moles, moles are made using PVC pipes and top of the mole is made using foam sheet these moles are about 5cm in diameter.Hammer is made of aluminum rod which is has a length of 25cm and an aluminium can
  
 
 # Interaction Aspect Details 
