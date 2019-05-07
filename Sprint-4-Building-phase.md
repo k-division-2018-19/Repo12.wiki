@@ -9,5 +9,10 @@ The calculation unit interacts with the momentary push buttons (input unit). Whe
 
 # Program 
 
+![Screenshot (80)](https://user-images.githubusercontent.com/47078151/57306372-50bccd00-7100-11e9-8b93-ff1cd929903d.png)
+
+
+![Screenshot (81)](https://user-images.githubusercontent.com/47078151/57306519-99748600-7100-11e9-898f-f18c33e20ef5.png)
+
 
 # Built sub-system photo 
