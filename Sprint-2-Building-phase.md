@@ -19,3 +19,4 @@ The LCD screen interacts with processing and calculating sub systems of the gami
 # Built sub-system photo 
 
 
+![Capture](https://user-images.githubusercontent.com/47187002/57284164-4255bd80-70ce-11e9-88ed-4cb70cb96eef.PNG)
