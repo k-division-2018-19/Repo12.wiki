@@ -14,4 +14,9 @@ Start button initializes the game and processing unit.When hammer hits the push 
 # Program
 
 
-# Built Sub system Photo 
+# Built Sub system Photo  
+
+
+
+
+![wdik](https://user-images.githubusercontent.com/47187002/57283563-0f5efa00-70cd-11e9-8d90-96663b17739f.jpeg)
