@@ -25,7 +25,7 @@
 
 ## 3D- Model: 
 
-![Screenshot (53)](https://user-images.githubusercontent.com/47078151/54863875-3c9d5600-4d74-11e9-9f4f-cb65e3350ac8.png)
+![Screenshot (82)](https://user-images.githubusercontent.com/47078151/57307984-215b8f80-7103-11e9-8820-445be8d3799b.png)
 
 
 ## Flow Chart:
